@@ -1,0 +1,463 @@
+@use 'tokens' as *;
+
+// ---------- Header / HUD ----------
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+
+  &__title {
+    font-size: 1.05rem;
+    font-weight: 800;
+  }
+
+  &__extra {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+  font-variant-numeric: tabular-nums;
+
+  &__item {
+    color: var(--color-muted);
+
+    b {
+      color: var(--color-text);
+      font-size: 1.15rem;
+    }
+
+    &.is-hot b {
+      color: var(--color-warn);
+    }
+  }
+
+  &__lives {
+    margin-left: auto;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+  }
+}
+
+.topbar__extra .hud__item b {
+  font-size: 1rem;
+}
+
+.heart {
+  color: var(--color-bad);
+
+  &.is-lost {
+    color: var(--color-line);
+  }
+}
+
+// ---------- Falling words ----------
+.falling {
+  height: 100%;
+  min-height: 0;
+  max-height: 100dvh;
+  padding-bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
+}
+
+.arena {
+  position: relative;
+  flex: 1;
+  min-height: 260px;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-l);
+
+  &__hint {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: var(--color-muted);
+  }
+
+  &__floor {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 36px;
+    background: linear-gradient(to top, var(--color-bad-bg), transparent);
+    pointer-events: none;
+  }
+}
+
+.word-card {
+  position: absolute;
+  width: 38%;
+  max-width: 280px;
+  transform: translateY(-100%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border: 2px solid var(--color-line);
+  border-left-width: 6px;
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-card);
+  will-change: top;
+
+  &--verb {
+    border-left-color: var(--pos-verb);
+  }
+
+  &--noun {
+    border-left-color: var(--pos-noun);
+  }
+
+  &--adj {
+    border-left-color: var(--pos-adj);
+  }
+
+  &__lemma {
+    font-size: 1.15rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  &.is-target {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-lift);
+    z-index: 2;
+  }
+
+  &.is-danger {
+    border-color: var(--color-bad);
+  }
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-2);
+  font-size: 1.2rem;
+  font-weight: 800;
+  background: var(--color-surface);
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.08s ease, border-color 0.12s ease;
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-accent);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(2px);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+  }
+}
+
+// ---------- Overlay ----------
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgb(245 244 239 / 0.86);
+  backdrop-filter: blur(3px);
+
+  &__card {
+    width: min(460px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-l);
+    box-shadow: var(--shadow-lift);
+  }
+
+  &__kicker {
+    color: var(--color-bad);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.8rem;
+  }
+
+  &__title {
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  &__chosen {
+    color: var(--color-bad);
+  }
+
+  &__label {
+    color: var(--color-muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+}
+
+// ---------- Round-based modes ----------
+.timer {
+  height: 6px;
+  background: var(--color-surface-2);
+  border-radius: 999px;
+  overflow: hidden;
+
+  &__fill {
+    height: 100%;
+    background: var(--color-accent);
+    transform-origin: left center;
+    animation: timer-shrink linear forwards;
+
+    &.is-paused {
+      animation-play-state: paused;
+    }
+  }
+}
+
+@keyframes timer-shrink {
+  from {
+    transform: scaleX(1);
+    background: var(--color-accent);
+  }
+
+  70% {
+    background: var(--color-warn);
+  }
+
+  to {
+    transform: scaleX(0);
+    background: var(--color-bad);
+  }
+}
+
+.round {
+  &__body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  &__question {
+    color: var(--color-muted);
+    text-align: center;
+  }
+
+  &__prep {
+    text-align: center;
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+
+    &--small {
+      font-size: 1.8rem;
+    }
+  }
+
+  &__hint {
+    text-align: center;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+
+  &--six {
+    grid-template-columns: 1fr 1fr;
+
+    @include tablet-up {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+.pick-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-height: 92px;
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  background: var(--color-surface);
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.08s ease, border-color 0.12s ease, background 0.12s ease;
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-accent);
+  }
+
+  &__lemma {
+    font-size: 1.1rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  &__preps {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
+  &.is-selected {
+    border-color: var(--color-accent);
+    background: var(--color-surface-2);
+  }
+
+  &.is-ok,
+  &.is-odd {
+    border-color: var(--color-ok);
+    background: var(--color-ok-bg);
+  }
+
+  &.is-wrong {
+    border-color: var(--color-bad);
+    background: var(--color-bad-bg);
+  }
+
+  &.is-missed {
+    border-color: var(--color-ok);
+    border-style: dashed;
+  }
+}
+
+.feedback {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-bottom: var(--space-4);
+
+  .btn {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  &__title {
+    font-weight: 700;
+
+    &.is-ok {
+      color: var(--color-ok);
+    }
+
+    &.is-bad {
+      color: var(--color-bad);
+    }
+  }
+}
+
+// ---------- Word family ----------
+.family {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  &__member {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-surface);
+    border: 2px solid var(--color-line);
+    border-radius: var(--radius-m);
+    box-shadow: var(--shadow-card);
+
+    &.is-ok {
+      border-color: var(--color-ok);
+    }
+
+    &.is-wrong {
+      border-color: var(--color-bad);
+    }
+  }
+
+  &__head {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  &__lemma {
+    font-size: 1.15rem;
+    font-weight: 800;
+  }
+
+  &__count {
+    margin-left: auto;
+    color: var(--color-muted);
+    font-size: 0.85rem;
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  padding: var(--space-2) var(--space-3);
+  font-weight: 700;
+  background: var(--color-surface);
+  border: 2px solid var(--color-line);
+  border-radius: 999px;
+  transition: border-color 0.12s ease, background 0.12s ease;
+
+  &:hover:not(:disabled) {
+    border-color: var(--color-accent);
+  }
+
+  &.is-selected {
+    border-color: var(--color-accent);
+    background: var(--color-surface-2);
+  }
+
+  &.is-ok {
+    border-color: var(--color-ok);
+    background: var(--color-ok-bg);
+  }
+
+  &.is-wrong {
+    border-color: var(--color-bad);
+    background: var(--color-bad-bg);
+  }
+
+  &.is-missed {
+    border-color: var(--color-ok);
+    border-style: dashed;
+  }
+}

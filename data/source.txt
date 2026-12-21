@@ -1,0 +1,363 @@
+# Source: Klett, Kontext C1, "Verbs, nouns, adjectives with prepositions" (13 pages).
+# Format per line: Verb | Noun | Adjective | Preposition+case (separated by /) | Family | zh | Note
+#  - multiple words in a cell are separated by " / "
+#  - zh starts with * => applies to all words in the row, otherwise only to the first word
+#  - Family is a freely chosen key for the word-family tasks
+#  - zh notes on pages 9/10 come from handwritten annotations in the PDF
+# Duplicates in the source (Abneigung, Anspruch, ausgehen, messen an + D) are listed only once.
+
+# --- Page 1
+abhängen|die Abhängigkeit|abhängig|von+D
+ablenken|die Ablenkung|abgelenkt|von+D/durch+A
+(sich) abmelden|die Abmeldung|abgemeldet|von+D
+|die Abneigung||gegen+A
+absehen||abgesehen|von+D
+abweichen|die Abweichung|abweichend|von+D
+abzielen|||auf+A
+|die Allergie|allergisch|auf+A/gegen+A
+|die Alternative|alternativ|zu+D
+ändern|die Änderung||an+D
+anfangen||angefangen|mit+D/bei+D
+|die Anfälligkeit|anfällig|für+A
+||angewiesen|auf+A
+||angetan|von+D
+sich ängstigen|die Angst||vor+D
+ankämpfen|||gegen+A
+(sich) anmelden|die Anmeldung|angemeldet|bei+D/für+A
+(sich) anpassen|die Anpassung|angepasst|an+A
+anrufen|der Anruf||bei+D
+|das Ansehen|angesehen|bei+D
+ansiedeln|die Ansiedlung|angesiedelt|bei+D/an+D
+|der Anspruch||auf+A
+|die Anstellung|angestellt|bei+D
+antworten|die Antwort||auf+A
+|die Anwesenheit|anwesend|bei+D
+appellieren|der Appell||an+D
+argumentieren|das Argument||für+A/gegen+A
+
+# --- Page 2
+arbeiten|die Arbeit||an+D/bei+D
+sich ärgern|der Ärger|verärgert|über+A
+||arm|an+D
+assoziieren|die Assoziation||mit+D
+auffordern|die Aufforderung|aufgefordert|zu+D
+|die Aufgeschlossenheit|aufgeschlossen|gegenüber+D
+sich aufregen|die Aufregung|aufgeregt|über+A
+ausbrechen|der Ausbruch|ausgebrochen|aus+D
+sich auseinandersetzen|die Auseinandersetzung||mit+D
+ausgehen||ausgehend|von+D
+äußern|die Äußerung||über+A
+ausgeben|die Ausgabe||für+A
+sich ausruhen|die Ruhe|ausgeruht|von+D
+sich austauschen|der Austausch||mit+D/über+A
+|die Aussicht||auf+A
+sich auswirken|die Auswirkung||auf+A
+sich auszeichnen||ausgezeichnet|durch+A
+|die Auszeichnung||für+A
+basieren||basierend|auf+D
+sich bedanken|der Dank||für+A/bei+D|dank
+bedeuten|die Bedeutung|bedeutend / bedeutsam|für+A
+|das Bedürfnis||nach+D
+sich befassen||befasst|mit+D
+befreien||frei|von+D
+
+# --- Page 3
+||befreundet|mit+D
+sich begeistern|die Begeisterung||für+A
+||begeistert|von+D
+beginnen|der Beginn||mit+D
+behandeln|die Behandlung||mit+D
+beitragen|der Beitrag||zu+D
+||bekannt|für+A/durch+A|bekannt
+|die Bekanntschaft|bekannt|mit+D|bekannt
+sich beklagen|die Klage||über+A
+(sich) belohnen|die Belohnung||für+A
+|die Beliebtheit|beliebt|bei+D
+sich bemühen|die Bemühung|bemüht|um+A
+|die Bereitschaft|bereit|zu+D/für+A
+berichten|der Bericht||über+A/von+D
+|die Berühmtheit|berühmt|für+A
+(sich) beschäftigen|die Beschäftigung|beschäftigt|mit+D
+sich beschweren|die Beschwerde||über+A/bei+D
+bestellen|die Bestellung|bestellt|bei+D
+sich beteiligen|die Beteiligung|beteiligt|an+D
+||betroffen|von+D
+|die Beunruhigung|beunruhigt|über+A
+sich bewerben|die Bewerbung||für+A/um+A/auf+A/bei+D
+|die Bezeichnung|bezeichnend|für+A
+sich beziehen|der Bezug||auf+A
+bitten|die Bitte||um+A
+||blass|vor+D
+blicken|der Blick||auf+A
+||böse|auf+A
+
+# --- Page 4
+||charakteristisch|für+A
+danken|der Dank|dankbar|für+A|dank
+|der Dank||an+A|dank
+denken|der Gedanke||an+A
+||gleichbedeutend|mit+D
+demonstrieren|die Demonstration||gegen+A/für+A
+diskutieren|die Diskussion / der Diskurs||über+A/mit+D
+sich drücken|||vor+D
+|die Eifersucht|eifersüchtig|auf+A
+sich eignen|die Eignung|geeignet|für+A/zu+D
+(sich) einarbeiten|die Einarbeitung|eingearbeitet|in+A
+|der Einblick||in+A
+einführen|die Einführung||in+A
+eingreifen|der Eingriff||in+A
+einhergehen|||mit+D
+einfließen|||in+A
+|der Einfluss||auf+A
+einladen|die Einladung||zu+D
+einsteigen|der Einstieg||in+A
+einstellen|die Einstellung||auf+A|einstellung
+|die Einstellung||zu+D|einstellung
+(sich) eintragen|der Eintrag||in+A/für+A
+|das Einverständnis|einverstanden|mit+D
+einwirken|die Einwirkung||auf+A
+einziehen|der Einzug|eingezogen|in+A
+sich empören|die Empörung|empört|über+A
+sich engagieren|das Engagement|engagiert|für+A
+entbinden|die Entbindung||von+D
+
+# --- Page 5
+(sich) entfernen|die Entfernung|entfernt|von+D
+entscheiden|die Entscheidung||über+A|entscheiden
+sich entscheiden|die Entscheidung|entscheidend|für+A/gegen+A/zwischen+D|entscheiden
+sich entschließen|der Entschluss / die Entschlossenheit|entschlossen|zu+D
+sich entschuldigen|die Entschuldigung||für+A/bei+D
+|das Entsetzen|entsetzt|über+A
+entstehen|die Entstehung|entstanden|aus+D/durch+A
+||enttäuscht|von+D
+|die Enttäuschung||über+A
+sich entwickeln|die Entwicklung||zu+D
+|die Erfahrung||mit+D|erfahren
+|die Erfahrung|erfahren|in+A/mit+D|erfahren
+erfahren|die Erfahrung||von+D/über+A|erfahren
+|der Erfolg|erfolgreich|in+D/bei+D
+ergänzen|die Ergänzung|ergänzt|durch+A
+sich ergeben|das Ergebnis||aus+D
+sich erhoffen||erhofft|von+D
+sich erholen|die Erholung|erholt|von+D
+(sich) erinnern|die Erinnerung||an+A
+|die Erklärung||für+A
+sich erkundigen|die Erkundigung||bei+D/nach+D/über+A|||The table gives “über + D”; “über + A” is customary.
+ermuntern|die Ermunterung||zu+D
+erschrecken|der Schreck|erschrocken|vor+D
+|das Erstaunen|erstaunt|über+A
+|die Erwartung||an+A/bei+D
+erziehen|die Erziehung|erzogen|zu+D
+erzählen|die Erzählung||von+D
+
+# --- Page 6
+|die Fähigkeit|fähig|zu+D
+festschreiben||festgeschrieben|in+D
+fliehen|die Flucht||vor+D
+folgen|die Folge||aus+D
+forschen|die Forschung||an+D
+fragen|die Frage||nach+D
+||frei|von+D
+sich freuen|die Freude||auf+A|freuen
+sich freuen|die Freude|erfreut|über+A|freuen
+sich freuen|die Freude||an+D|freuen
+||freundlich|zu+D
+|die Freundschaft|befreundet|mit+D
+||froh|über+A
+sich fürchten|die Furcht||vor+D
+|die Gefahr|gefährlich|für+A
+gefallen|der Gefallen||an+D
+gelten|die Gültigkeit|gültig|für+A
+||gerührt|von+D
+||gespannt|auf+A
+gewinnen|der Gewinn||an+D
+sich gewöhnen|die Gewöhnung|gewöhnt|an+A
+glauben|der Glaube||an+A
+|die Gleichgültigkeit|gleichgültig|gegenüber+D
+||glücklich|über+A
+gratulieren|die Gratulation||zu+D
+greifen|der Griff||nach+D/zu+D
+||gut|in+D/zu+D/für+A
+|die Haltung||zu+D
+
+# --- Page 7
+handeln|||von+D
+handeln|der Handel||mit+D
+sich handeln|||um+A
+helfen|die Hilfe|behilflich|bei+D
+|die Herausforderung|herausfordernd|für+A
+hinausgehen||hinausgehend|über+A
+hinweisen|der Hinweis||auf+A
+sich hinwegsetzen|||über+A
+hoffen|die Hoffnung||auf+A
+sich identifizieren|die Identifikation|identifiziert|mit+D
+sich informieren|die Information|informiert|über+A/bei+D
+inspirieren|die Inspiration||zu+D|||The table writes “inspizieren” (probably a typo).
+sich integrieren|die Integration|integriert|in+A
+sich interessieren|das Interesse||für+A|interessieren
+|das Interesse|interessiert|an+D|interessieren
+investieren|die Investition||in+A
+|die Irritation|irritiert|von+D/über+A
+kämpfen|der Kampf||für+A/gegen+A/mit+D/um+A
+klagen|die Klage||über+A
+klingen|der Klang||nach+D
+kommunizieren|die Kommunikation||mit+D/über+A
+(sich) konfrontieren|die Konfrontation|konfrontiert|mit+D|||The table writes “sich konfrontierten” (typo).
+sich konzentrieren|die Konzentration|konzentriert|auf+A
+|die Kritik|kritisch|gegenüber+D
+|die Liebe|lieb|zu+D
+mangeln|der Mangel||an+D
+sich melden||gemeldet|bei+D
+messen||gemessen|an+D|messen
+
+# --- Page 8
+sich messen||gemessen|mit+D|messen
+|das Misstrauen|misstrauisch|gegenüber+D
+motivieren|die Motivation|motiviert|zu+D/für+A
+nachfragen|die Nachfrage|nachgefragt|bei+D
+|der Neid|neidisch|auf+A
+neigen|die Neigung||zu+D
+||nett|zu+D
+|die Neugier / die Neugierde|neugierig|auf+A
+|die Notwendigkeit|notwendig|für+A
+nützen|der Nutzen|nützlich|für+A
+meinen|die Meinung||zu+D
+sich öffnen|die Offenheit|offen|für+A/gegenüber+D
+sich orientieren|die Orientierung||an+D
+passen||passend|zu+D
+plädieren|das Plädoyer||für+A
+profitieren|||von+D
+protestieren|der Protest||gegen+A
+punkten|||mit+D
+(he)rangehen|||an+A
+raten|der Rat||zu+D
+reagieren|die Reaktion||auf+A/bei+D
+|das Recht||auf+A
+reden|die Rede||von+D/über+A|sprechen
+|der Reichtum|reich|an+D
+reizen|der Reiz||an+D
+|der Respekt||vor+D
+(sich) retten|die Rettung||vor+D
+
+# --- Page 9 (zh = handwritten annotations)
+sich richten||gerichtet|an+A||*面向，瞄准
+sagen|||zu+D/über+A
+|der Schaden|schädlich|für+A||*损伤，损失，有害
+sich schämen|die Scham||für+A||羞耻，惭愧
+scheitern|||an+D||失败；落空，搁浅，遇难
+schließen|||auf+A||根据……得出结论
+schmecken|der Geschmack||nach+D||尝起来像
+schreiben|das Schreiben||an+A||给……写信／邮件／SNS
+|die Schuld|schuld|an+D||*责任归咎于
+sensibilisieren|die Sensibilität|sensibel|für+A||*对……敏感
+|die Sicherheit|sicher|vor+D
+siegen|der Sieg||über+A
+|die Skepsis|skeptisch|gegenüber+D
+sich sorgen|die Sorge|besorgt|um+A
+sich spezialisieren|die Spezialisierung|spezialisiert|auf+A
+sprechen|das Gespräch||über+A/mit+D|sprechen
+sprechen|die Rede||von+D|sprechen
+spielen|das Spiel||mit+D
+sterben|||an+D
+stimmen|die Stimme||für+A
+|der Stolz|stolz|auf+A
+(sich) streiten|der Streit||über+A/um+A/mit+D
+suchen|die Suche||nach+D
+|das Talent|talentiert|für+A
+tauschen|der Tausch||gegen+A/mit+D
+teilhaben|die Teilhabe||an+D
+teilnehmen|die Teilnahme||an+D
+telefonieren|das Telefonat||mit+D
+
+# --- Page 10
+tendieren|die Tendenz||zu+D||趋向
+trauern|die Trauer||um+A|trauer
+|die Trauer|traurig|über+A|trauer
+träumen|der Traum||von+D
+sich treffen|das Treffen||mit+D
+(sich) trennen|die Trennung|getrennt|von+D
+||typisch|für+A
+|der Überblick||über+A
+||überrascht|von+D|überrascht
+|die Überraschung|überrascht|über+A|überrascht
+übersetzen|die Übersetzung|übersetzt|aus+D/in+A
+sich übertragen|die Übertragung||auf+A
+(sich) überzeugen||überzeugt|von+D
+umgehen|der Umgang||mit+D
+umschulen|die Umschulung||zu+D
+sich umsehen|||nach+D
+umsteigen|der Umstieg||auf+A
+(sich) umstellen|die Umstellung||auf+A
+unterbrechen|die Unterbrechung||bei+D
+sich unterhalten|die Unterhaltung||über+A/mit+D
+sich unterscheiden|die Unterscheidung||von+D/nach+D|unterscheiden
+||unterscheidbar|nach+D|unterscheiden
+|der Unterschied|unterschiedlich|zu+D|unterscheiden
+unterscheiden|der Unterschied / die Unterscheidung||zwischen+D|unterscheiden
+unterstützen|die Unterstützung||bei+D/durch+A
+|die Ursache|ursächlich|für+A
+sich verabreden|die Verabredung|verabredet|mit+D/zu+D
+sich verabschieden|die Verabschiedung||von+D
+
+# --- Page 11
+|die Verantwortung|verantwortlich|für+A
+verbinden|die Verbindung|verbunden|mit+D
+verfügen|die Verfügbarkeit||über+A
+verführen|die Verführung||zu+D
+vergleichen|der Vergleich|vergleichbar / verglichen|mit+D
+sich verhalten|das Verhalten||gegenüber+D
+|das Verhältnis||zwischen+D
+verhandeln|die Verhandlung||mit+D/über+A
+||verheiratet|mit+D
+verknüpfen|die Verknüpfung|verknüpft|mit+D
+verlangen|das Verlangen||nach+D
+sich verlieben|die Verliebtheit|verliebt|in+A
+sich verpflichten|die Verpflichtung|verpflichtet|zu+D
+||verrückt|nach+D
+verschieben|die Verschiebung||auf+A
+||verschieden|von+D
+sich versichern|die Versicherung|versichert|gegen+A
+sich versöhnen|die Versöhnung|versöhnt|mit+D
+versorgen|die Versorgung|versorgt|mit+D
+|das Verständnis||für+A|verstehen
+verstehen|||von+D|verstehen
+vertragen|die Verträglichkeit|verträglich|mit+D
+sich vorstellen|||unter+D
+verstoßen|der Verstoß||gegen+A
+vertrauen|das Vertrauen||auf+A/in+A|vertrauen
+||vertraut|mit+D|vertrauen
+|die Verwandtschaft|verwandt|mit+D
+verwechseln|die Verwechslung|verwechselt|mit+D
+
+# --- Page 12
+verweisen|der Verweis||auf+A
+verwenden|die Verwendung||für+A/zu+D/bei+D/in+D
+verzichten|der Verzicht||auf+A
+verzweifeln||verzweifelt|an+D
+||voll|von+D
+sich vorbereiten|die Vorbereitung|vorbereitet|auf+A
+vorkommen|das Vorkommen||bei+D
+warnen|die Warnung||vor+D
+warten|das Warten||auf+A
+weitergeben|die Weitergabe||an+A
+werben|die Werbung||für+A
+wetten|die Wette||um+A/mit+D
+|die Wichtigkeit|wichtig|für+A
+|der Widerspruch||zu+D
+wirken|die Wirkung||auf+A
+sich wohlfühlen|||mit+D/bei+D
+|der Wunsch||nach+D
+|die Wut|wütend|auf+A
+sich wundern|die Verwunderung|verwundert|über+A
+|die Zufriedenheit|zufrieden|mit+D
+|die Zugehörigkeit|zugehörig|zu+D
+|die Zuneigung||für+A/zu+D
+|die Zurückhaltung|zurückhaltend|gegenüber+D
+zusammenarbeiten|die Zusammenarbeit||mit+D
+zusammenhängen|der Zusammenhang||mit+D
+zustimmen|die Zustimmung||zu+D
+|die Zuständigkeit|zuständig|für+A
+zweifeln|der Zweifel||an+D
+
+# --- Page 13
+zwingen|der Zwang||zu+D

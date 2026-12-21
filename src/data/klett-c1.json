@@ -1,0 +1,5309 @@
+{
+ "meta": {
+  "source": "Klett, Kontext C1: Verbs, nouns, adjectives with prepositions",
+  "rows": 330,
+  "entryCount": 636,
+  "counts": {
+   "verb": 225,
+   "noun": 256,
+   "adj": 155
+  }
+ },
+ "entries": [
+  {
+   "id": "v1",
+   "pos": "verb",
+   "lemma": "abhängen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n2",
+   "pos": "noun",
+   "lemma": "die Abhängigkeit",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a3",
+   "pos": "adj",
+   "lemma": "abhängig",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v4",
+   "pos": "verb",
+   "lemma": "ablenken",
+   "preps": [
+    "von+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n5",
+   "pos": "noun",
+   "lemma": "die Ablenkung",
+   "preps": [
+    "von+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "a6",
+   "pos": "adj",
+   "lemma": "abgelenkt",
+   "preps": [
+    "von+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "v7",
+   "pos": "verb",
+   "lemma": "(sich) abmelden",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n8",
+   "pos": "noun",
+   "lemma": "die Abmeldung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a9",
+   "pos": "adj",
+   "lemma": "abgemeldet",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n10",
+   "pos": "noun",
+   "lemma": "die Abneigung",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v11",
+   "pos": "verb",
+   "lemma": "absehen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a12",
+   "pos": "adj",
+   "lemma": "abgesehen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v13",
+   "pos": "verb",
+   "lemma": "abweichen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n14",
+   "pos": "noun",
+   "lemma": "die Abweichung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a15",
+   "pos": "adj",
+   "lemma": "abweichend",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v16",
+   "pos": "verb",
+   "lemma": "abzielen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n17",
+   "pos": "noun",
+   "lemma": "die Allergie",
+   "preps": [
+    "auf+A",
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "a18",
+   "pos": "adj",
+   "lemma": "allergisch",
+   "preps": [
+    "auf+A",
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "n19",
+   "pos": "noun",
+   "lemma": "die Alternative",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a20",
+   "pos": "adj",
+   "lemma": "alternativ",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v21",
+   "pos": "verb",
+   "lemma": "ändern",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n22",
+   "pos": "noun",
+   "lemma": "die Änderung",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v23",
+   "pos": "verb",
+   "lemma": "anfangen",
+   "preps": [
+    "mit+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a24",
+   "pos": "adj",
+   "lemma": "angefangen",
+   "preps": [
+    "mit+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n25",
+   "pos": "noun",
+   "lemma": "die Anfälligkeit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a26",
+   "pos": "adj",
+   "lemma": "anfällig",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a27",
+   "pos": "adj",
+   "lemma": "angewiesen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a28",
+   "pos": "adj",
+   "lemma": "angetan",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v29",
+   "pos": "verb",
+   "lemma": "sich ängstigen",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n30",
+   "pos": "noun",
+   "lemma": "die Angst",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v31",
+   "pos": "verb",
+   "lemma": "ankämpfen",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v32",
+   "pos": "verb",
+   "lemma": "(sich) anmelden",
+   "preps": [
+    "bei+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n33",
+   "pos": "noun",
+   "lemma": "die Anmeldung",
+   "preps": [
+    "bei+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "a34",
+   "pos": "adj",
+   "lemma": "angemeldet",
+   "preps": [
+    "bei+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "v35",
+   "pos": "verb",
+   "lemma": "(sich) anpassen",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n36",
+   "pos": "noun",
+   "lemma": "die Anpassung",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "a37",
+   "pos": "adj",
+   "lemma": "angepasst",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "v38",
+   "pos": "verb",
+   "lemma": "anrufen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n39",
+   "pos": "noun",
+   "lemma": "der Anruf",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n40",
+   "pos": "noun",
+   "lemma": "das Ansehen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a41",
+   "pos": "adj",
+   "lemma": "angesehen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v42",
+   "pos": "verb",
+   "lemma": "ansiedeln",
+   "preps": [
+    "bei+D",
+    "an+D"
+   ]
+  },
+  {
+   "id": "n43",
+   "pos": "noun",
+   "lemma": "die Ansiedlung",
+   "preps": [
+    "bei+D",
+    "an+D"
+   ]
+  },
+  {
+   "id": "a44",
+   "pos": "adj",
+   "lemma": "angesiedelt",
+   "preps": [
+    "bei+D",
+    "an+D"
+   ]
+  },
+  {
+   "id": "n45",
+   "pos": "noun",
+   "lemma": "der Anspruch",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n46",
+   "pos": "noun",
+   "lemma": "die Anstellung",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a47",
+   "pos": "adj",
+   "lemma": "angestellt",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v48",
+   "pos": "verb",
+   "lemma": "antworten",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n49",
+   "pos": "noun",
+   "lemma": "die Antwort",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n50",
+   "pos": "noun",
+   "lemma": "die Anwesenheit",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a51",
+   "pos": "adj",
+   "lemma": "anwesend",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v52",
+   "pos": "verb",
+   "lemma": "appellieren",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n53",
+   "pos": "noun",
+   "lemma": "der Appell",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v54",
+   "pos": "verb",
+   "lemma": "argumentieren",
+   "preps": [
+    "für+A",
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "n55",
+   "pos": "noun",
+   "lemma": "das Argument",
+   "preps": [
+    "für+A",
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v56",
+   "pos": "verb",
+   "lemma": "arbeiten",
+   "preps": [
+    "an+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n57",
+   "pos": "noun",
+   "lemma": "die Arbeit",
+   "preps": [
+    "an+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v58",
+   "pos": "verb",
+   "lemma": "sich ärgern",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n59",
+   "pos": "noun",
+   "lemma": "der Ärger",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a60",
+   "pos": "adj",
+   "lemma": "verärgert",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a61",
+   "pos": "adj",
+   "lemma": "arm",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v62",
+   "pos": "verb",
+   "lemma": "assoziieren",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n63",
+   "pos": "noun",
+   "lemma": "die Assoziation",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v64",
+   "pos": "verb",
+   "lemma": "auffordern",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n65",
+   "pos": "noun",
+   "lemma": "die Aufforderung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a66",
+   "pos": "adj",
+   "lemma": "aufgefordert",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n67",
+   "pos": "noun",
+   "lemma": "die Aufgeschlossenheit",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a68",
+   "pos": "adj",
+   "lemma": "aufgeschlossen",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "v69",
+   "pos": "verb",
+   "lemma": "sich aufregen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n70",
+   "pos": "noun",
+   "lemma": "die Aufregung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a71",
+   "pos": "adj",
+   "lemma": "aufgeregt",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v72",
+   "pos": "verb",
+   "lemma": "ausbrechen",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "n73",
+   "pos": "noun",
+   "lemma": "der Ausbruch",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "a74",
+   "pos": "adj",
+   "lemma": "ausgebrochen",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "v75",
+   "pos": "verb",
+   "lemma": "sich auseinandersetzen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n76",
+   "pos": "noun",
+   "lemma": "die Auseinandersetzung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v77",
+   "pos": "verb",
+   "lemma": "ausgehen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a78",
+   "pos": "adj",
+   "lemma": "ausgehend",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v79",
+   "pos": "verb",
+   "lemma": "äußern",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n80",
+   "pos": "noun",
+   "lemma": "die Äußerung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v81",
+   "pos": "verb",
+   "lemma": "ausgeben",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n82",
+   "pos": "noun",
+   "lemma": "die Ausgabe",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v83",
+   "pos": "verb",
+   "lemma": "sich ausruhen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n84",
+   "pos": "noun",
+   "lemma": "die Ruhe",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a85",
+   "pos": "adj",
+   "lemma": "ausgeruht",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v86",
+   "pos": "verb",
+   "lemma": "sich austauschen",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "n87",
+   "pos": "noun",
+   "lemma": "der Austausch",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "n88",
+   "pos": "noun",
+   "lemma": "die Aussicht",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v89",
+   "pos": "verb",
+   "lemma": "sich auswirken",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n90",
+   "pos": "noun",
+   "lemma": "die Auswirkung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v91",
+   "pos": "verb",
+   "lemma": "sich auszeichnen",
+   "preps": [
+    "durch+A"
+   ]
+  },
+  {
+   "id": "a92",
+   "pos": "adj",
+   "lemma": "ausgezeichnet",
+   "preps": [
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n93",
+   "pos": "noun",
+   "lemma": "die Auszeichnung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v94",
+   "pos": "verb",
+   "lemma": "basieren",
+   "preps": [
+    "auf+D"
+   ]
+  },
+  {
+   "id": "a95",
+   "pos": "adj",
+   "lemma": "basierend",
+   "preps": [
+    "auf+D"
+   ]
+  },
+  {
+   "id": "v96",
+   "pos": "verb",
+   "lemma": "sich bedanken",
+   "preps": [
+    "für+A",
+    "bei+D"
+   ],
+   "family": "dank"
+  },
+  {
+   "id": "n97",
+   "pos": "noun",
+   "lemma": "der Dank",
+   "preps": [
+    "für+A",
+    "bei+D",
+    "an+A"
+   ],
+   "family": "dank"
+  },
+  {
+   "id": "v98",
+   "pos": "verb",
+   "lemma": "bedeuten",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n99",
+   "pos": "noun",
+   "lemma": "die Bedeutung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a100",
+   "pos": "adj",
+   "lemma": "bedeutend",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a101",
+   "pos": "adj",
+   "lemma": "bedeutsam",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n102",
+   "pos": "noun",
+   "lemma": "das Bedürfnis",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v103",
+   "pos": "verb",
+   "lemma": "sich befassen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a104",
+   "pos": "adj",
+   "lemma": "befasst",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v105",
+   "pos": "verb",
+   "lemma": "befreien",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a106",
+   "pos": "adj",
+   "lemma": "frei",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a107",
+   "pos": "adj",
+   "lemma": "befreundet",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v108",
+   "pos": "verb",
+   "lemma": "sich begeistern",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n109",
+   "pos": "noun",
+   "lemma": "die Begeisterung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a110",
+   "pos": "adj",
+   "lemma": "begeistert",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v111",
+   "pos": "verb",
+   "lemma": "beginnen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n112",
+   "pos": "noun",
+   "lemma": "der Beginn",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v113",
+   "pos": "verb",
+   "lemma": "behandeln",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n114",
+   "pos": "noun",
+   "lemma": "die Behandlung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v115",
+   "pos": "verb",
+   "lemma": "beitragen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n116",
+   "pos": "noun",
+   "lemma": "der Beitrag",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a117",
+   "pos": "adj",
+   "lemma": "bekannt",
+   "preps": [
+    "für+A",
+    "durch+A",
+    "mit+D"
+   ],
+   "family": "bekannt"
+  },
+  {
+   "id": "n118",
+   "pos": "noun",
+   "lemma": "die Bekanntschaft",
+   "preps": [
+    "mit+D"
+   ],
+   "family": "bekannt"
+  },
+  {
+   "id": "v119",
+   "pos": "verb",
+   "lemma": "sich beklagen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n120",
+   "pos": "noun",
+   "lemma": "die Klage",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v121",
+   "pos": "verb",
+   "lemma": "(sich) belohnen",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n122",
+   "pos": "noun",
+   "lemma": "die Belohnung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n123",
+   "pos": "noun",
+   "lemma": "die Beliebtheit",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a124",
+   "pos": "adj",
+   "lemma": "beliebt",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v125",
+   "pos": "verb",
+   "lemma": "sich bemühen",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "n126",
+   "pos": "noun",
+   "lemma": "die Bemühung",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "a127",
+   "pos": "adj",
+   "lemma": "bemüht",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "n128",
+   "pos": "noun",
+   "lemma": "die Bereitschaft",
+   "preps": [
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "a129",
+   "pos": "adj",
+   "lemma": "bereit",
+   "preps": [
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "v130",
+   "pos": "verb",
+   "lemma": "berichten",
+   "preps": [
+    "über+A",
+    "von+D"
+   ]
+  },
+  {
+   "id": "n131",
+   "pos": "noun",
+   "lemma": "der Bericht",
+   "preps": [
+    "über+A",
+    "von+D"
+   ]
+  },
+  {
+   "id": "n132",
+   "pos": "noun",
+   "lemma": "die Berühmtheit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a133",
+   "pos": "adj",
+   "lemma": "berühmt",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v134",
+   "pos": "verb",
+   "lemma": "(sich) beschäftigen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n135",
+   "pos": "noun",
+   "lemma": "die Beschäftigung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a136",
+   "pos": "adj",
+   "lemma": "beschäftigt",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v137",
+   "pos": "verb",
+   "lemma": "sich beschweren",
+   "preps": [
+    "über+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n138",
+   "pos": "noun",
+   "lemma": "die Beschwerde",
+   "preps": [
+    "über+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v139",
+   "pos": "verb",
+   "lemma": "bestellen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n140",
+   "pos": "noun",
+   "lemma": "die Bestellung",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a141",
+   "pos": "adj",
+   "lemma": "bestellt",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v142",
+   "pos": "verb",
+   "lemma": "sich beteiligen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n143",
+   "pos": "noun",
+   "lemma": "die Beteiligung",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "a144",
+   "pos": "adj",
+   "lemma": "beteiligt",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "a145",
+   "pos": "adj",
+   "lemma": "betroffen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n146",
+   "pos": "noun",
+   "lemma": "die Beunruhigung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a147",
+   "pos": "adj",
+   "lemma": "beunruhigt",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v148",
+   "pos": "verb",
+   "lemma": "sich bewerben",
+   "preps": [
+    "für+A",
+    "um+A",
+    "auf+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n149",
+   "pos": "noun",
+   "lemma": "die Bewerbung",
+   "preps": [
+    "für+A",
+    "um+A",
+    "auf+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n150",
+   "pos": "noun",
+   "lemma": "die Bezeichnung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a151",
+   "pos": "adj",
+   "lemma": "bezeichnend",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v152",
+   "pos": "verb",
+   "lemma": "sich beziehen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n153",
+   "pos": "noun",
+   "lemma": "der Bezug",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v154",
+   "pos": "verb",
+   "lemma": "bitten",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "n155",
+   "pos": "noun",
+   "lemma": "die Bitte",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "a156",
+   "pos": "adj",
+   "lemma": "blass",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v157",
+   "pos": "verb",
+   "lemma": "blicken",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n158",
+   "pos": "noun",
+   "lemma": "der Blick",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a159",
+   "pos": "adj",
+   "lemma": "böse",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a160",
+   "pos": "adj",
+   "lemma": "charakteristisch",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v161",
+   "pos": "verb",
+   "lemma": "danken",
+   "preps": [
+    "für+A"
+   ],
+   "family": "dank"
+  },
+  {
+   "id": "a162",
+   "pos": "adj",
+   "lemma": "dankbar",
+   "preps": [
+    "für+A"
+   ],
+   "family": "dank"
+  },
+  {
+   "id": "v163",
+   "pos": "verb",
+   "lemma": "denken",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n164",
+   "pos": "noun",
+   "lemma": "der Gedanke",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "a165",
+   "pos": "adj",
+   "lemma": "gleichbedeutend",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v166",
+   "pos": "verb",
+   "lemma": "demonstrieren",
+   "preps": [
+    "gegen+A",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n167",
+   "pos": "noun",
+   "lemma": "die Demonstration",
+   "preps": [
+    "gegen+A",
+    "für+A"
+   ]
+  },
+  {
+   "id": "v168",
+   "pos": "verb",
+   "lemma": "diskutieren",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n169",
+   "pos": "noun",
+   "lemma": "die Diskussion",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n170",
+   "pos": "noun",
+   "lemma": "der Diskurs",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v171",
+   "pos": "verb",
+   "lemma": "sich drücken",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n172",
+   "pos": "noun",
+   "lemma": "die Eifersucht",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a173",
+   "pos": "adj",
+   "lemma": "eifersüchtig",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v174",
+   "pos": "verb",
+   "lemma": "sich eignen",
+   "preps": [
+    "für+A",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n175",
+   "pos": "noun",
+   "lemma": "die Eignung",
+   "preps": [
+    "für+A",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a176",
+   "pos": "adj",
+   "lemma": "geeignet",
+   "preps": [
+    "für+A",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v177",
+   "pos": "verb",
+   "lemma": "(sich) einarbeiten",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n178",
+   "pos": "noun",
+   "lemma": "die Einarbeitung",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "a179",
+   "pos": "adj",
+   "lemma": "eingearbeitet",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n180",
+   "pos": "noun",
+   "lemma": "der Einblick",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v181",
+   "pos": "verb",
+   "lemma": "einführen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n182",
+   "pos": "noun",
+   "lemma": "die Einführung",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v183",
+   "pos": "verb",
+   "lemma": "eingreifen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n184",
+   "pos": "noun",
+   "lemma": "der Eingriff",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v185",
+   "pos": "verb",
+   "lemma": "einhergehen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v186",
+   "pos": "verb",
+   "lemma": "einfließen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n187",
+   "pos": "noun",
+   "lemma": "der Einfluss",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v188",
+   "pos": "verb",
+   "lemma": "einladen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n189",
+   "pos": "noun",
+   "lemma": "die Einladung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v190",
+   "pos": "verb",
+   "lemma": "einsteigen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n191",
+   "pos": "noun",
+   "lemma": "der Einstieg",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v192",
+   "pos": "verb",
+   "lemma": "einstellen",
+   "preps": [
+    "auf+A"
+   ],
+   "family": "einstellung"
+  },
+  {
+   "id": "n193",
+   "pos": "noun",
+   "lemma": "die Einstellung",
+   "preps": [
+    "auf+A",
+    "zu+D"
+   ],
+   "family": "einstellung"
+  },
+  {
+   "id": "v194",
+   "pos": "verb",
+   "lemma": "(sich) eintragen",
+   "preps": [
+    "in+A",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n195",
+   "pos": "noun",
+   "lemma": "der Eintrag",
+   "preps": [
+    "in+A",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n196",
+   "pos": "noun",
+   "lemma": "das Einverständnis",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a197",
+   "pos": "adj",
+   "lemma": "einverstanden",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v198",
+   "pos": "verb",
+   "lemma": "einwirken",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n199",
+   "pos": "noun",
+   "lemma": "die Einwirkung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v200",
+   "pos": "verb",
+   "lemma": "einziehen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n201",
+   "pos": "noun",
+   "lemma": "der Einzug",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "a202",
+   "pos": "adj",
+   "lemma": "eingezogen",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v203",
+   "pos": "verb",
+   "lemma": "sich empören",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n204",
+   "pos": "noun",
+   "lemma": "die Empörung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a205",
+   "pos": "adj",
+   "lemma": "empört",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v206",
+   "pos": "verb",
+   "lemma": "sich engagieren",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n207",
+   "pos": "noun",
+   "lemma": "das Engagement",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a208",
+   "pos": "adj",
+   "lemma": "engagiert",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v209",
+   "pos": "verb",
+   "lemma": "entbinden",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n210",
+   "pos": "noun",
+   "lemma": "die Entbindung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v211",
+   "pos": "verb",
+   "lemma": "(sich) entfernen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n212",
+   "pos": "noun",
+   "lemma": "die Entfernung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a213",
+   "pos": "adj",
+   "lemma": "entfernt",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v214",
+   "pos": "verb",
+   "lemma": "entscheiden",
+   "preps": [
+    "über+A"
+   ],
+   "family": "entscheiden"
+  },
+  {
+   "id": "n215",
+   "pos": "noun",
+   "lemma": "die Entscheidung",
+   "preps": [
+    "über+A",
+    "für+A",
+    "gegen+A",
+    "zwischen+D"
+   ],
+   "family": "entscheiden"
+  },
+  {
+   "id": "v216",
+   "pos": "verb",
+   "lemma": "sich entscheiden",
+   "preps": [
+    "für+A",
+    "gegen+A",
+    "zwischen+D"
+   ],
+   "family": "entscheiden"
+  },
+  {
+   "id": "a217",
+   "pos": "adj",
+   "lemma": "entscheidend",
+   "preps": [
+    "für+A",
+    "gegen+A",
+    "zwischen+D"
+   ],
+   "family": "entscheiden"
+  },
+  {
+   "id": "v218",
+   "pos": "verb",
+   "lemma": "sich entschließen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n219",
+   "pos": "noun",
+   "lemma": "der Entschluss",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n220",
+   "pos": "noun",
+   "lemma": "die Entschlossenheit",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a221",
+   "pos": "adj",
+   "lemma": "entschlossen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v222",
+   "pos": "verb",
+   "lemma": "sich entschuldigen",
+   "preps": [
+    "für+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n223",
+   "pos": "noun",
+   "lemma": "die Entschuldigung",
+   "preps": [
+    "für+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n224",
+   "pos": "noun",
+   "lemma": "das Entsetzen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a225",
+   "pos": "adj",
+   "lemma": "entsetzt",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v226",
+   "pos": "verb",
+   "lemma": "entstehen",
+   "preps": [
+    "aus+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n227",
+   "pos": "noun",
+   "lemma": "die Entstehung",
+   "preps": [
+    "aus+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "a228",
+   "pos": "adj",
+   "lemma": "entstanden",
+   "preps": [
+    "aus+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "a229",
+   "pos": "adj",
+   "lemma": "enttäuscht",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n230",
+   "pos": "noun",
+   "lemma": "die Enttäuschung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v231",
+   "pos": "verb",
+   "lemma": "sich entwickeln",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n232",
+   "pos": "noun",
+   "lemma": "die Entwicklung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n233",
+   "pos": "noun",
+   "lemma": "die Erfahrung",
+   "preps": [
+    "mit+D",
+    "in+A",
+    "von+D",
+    "über+A"
+   ],
+   "family": "erfahren"
+  },
+  {
+   "id": "a234",
+   "pos": "adj",
+   "lemma": "erfahren",
+   "preps": [
+    "in+A",
+    "mit+D"
+   ],
+   "family": "erfahren"
+  },
+  {
+   "id": "v235",
+   "pos": "verb",
+   "lemma": "erfahren",
+   "preps": [
+    "von+D",
+    "über+A"
+   ],
+   "family": "erfahren"
+  },
+  {
+   "id": "n236",
+   "pos": "noun",
+   "lemma": "der Erfolg",
+   "preps": [
+    "in+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a237",
+   "pos": "adj",
+   "lemma": "erfolgreich",
+   "preps": [
+    "in+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v238",
+   "pos": "verb",
+   "lemma": "ergänzen",
+   "preps": [
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n239",
+   "pos": "noun",
+   "lemma": "die Ergänzung",
+   "preps": [
+    "durch+A"
+   ]
+  },
+  {
+   "id": "a240",
+   "pos": "adj",
+   "lemma": "ergänzt",
+   "preps": [
+    "durch+A"
+   ]
+  },
+  {
+   "id": "v241",
+   "pos": "verb",
+   "lemma": "sich ergeben",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "n242",
+   "pos": "noun",
+   "lemma": "das Ergebnis",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "v243",
+   "pos": "verb",
+   "lemma": "sich erhoffen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a244",
+   "pos": "adj",
+   "lemma": "erhofft",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v245",
+   "pos": "verb",
+   "lemma": "sich erholen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n246",
+   "pos": "noun",
+   "lemma": "die Erholung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a247",
+   "pos": "adj",
+   "lemma": "erholt",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v248",
+   "pos": "verb",
+   "lemma": "(sich) erinnern",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n249",
+   "pos": "noun",
+   "lemma": "die Erinnerung",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n250",
+   "pos": "noun",
+   "lemma": "die Erklärung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v251",
+   "pos": "verb",
+   "lemma": "sich erkundigen",
+   "preps": [
+    "bei+D",
+    "nach+D",
+    "über+A"
+   ],
+   "note": "The table gives “über + D”; “über + A” is customary."
+  },
+  {
+   "id": "n252",
+   "pos": "noun",
+   "lemma": "die Erkundigung",
+   "preps": [
+    "bei+D",
+    "nach+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "v253",
+   "pos": "verb",
+   "lemma": "ermuntern",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n254",
+   "pos": "noun",
+   "lemma": "die Ermunterung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v255",
+   "pos": "verb",
+   "lemma": "erschrecken",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n256",
+   "pos": "noun",
+   "lemma": "der Schreck",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "a257",
+   "pos": "adj",
+   "lemma": "erschrocken",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n258",
+   "pos": "noun",
+   "lemma": "das Erstaunen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a259",
+   "pos": "adj",
+   "lemma": "erstaunt",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n260",
+   "pos": "noun",
+   "lemma": "die Erwartung",
+   "preps": [
+    "an+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v261",
+   "pos": "verb",
+   "lemma": "erziehen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n262",
+   "pos": "noun",
+   "lemma": "die Erziehung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a263",
+   "pos": "adj",
+   "lemma": "erzogen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v264",
+   "pos": "verb",
+   "lemma": "erzählen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n265",
+   "pos": "noun",
+   "lemma": "die Erzählung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n266",
+   "pos": "noun",
+   "lemma": "die Fähigkeit",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a267",
+   "pos": "adj",
+   "lemma": "fähig",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v268",
+   "pos": "verb",
+   "lemma": "festschreiben",
+   "preps": [
+    "in+D"
+   ]
+  },
+  {
+   "id": "a269",
+   "pos": "adj",
+   "lemma": "festgeschrieben",
+   "preps": [
+    "in+D"
+   ]
+  },
+  {
+   "id": "v270",
+   "pos": "verb",
+   "lemma": "fliehen",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n271",
+   "pos": "noun",
+   "lemma": "die Flucht",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v272",
+   "pos": "verb",
+   "lemma": "folgen",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "n273",
+   "pos": "noun",
+   "lemma": "die Folge",
+   "preps": [
+    "aus+D"
+   ]
+  },
+  {
+   "id": "v274",
+   "pos": "verb",
+   "lemma": "forschen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n275",
+   "pos": "noun",
+   "lemma": "die Forschung",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v276",
+   "pos": "verb",
+   "lemma": "fragen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n277",
+   "pos": "noun",
+   "lemma": "die Frage",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v278",
+   "pos": "verb",
+   "lemma": "sich freuen",
+   "preps": [
+    "auf+A",
+    "über+A",
+    "an+D"
+   ],
+   "family": "freuen"
+  },
+  {
+   "id": "n279",
+   "pos": "noun",
+   "lemma": "die Freude",
+   "preps": [
+    "auf+A",
+    "über+A",
+    "an+D"
+   ],
+   "family": "freuen"
+  },
+  {
+   "id": "a280",
+   "pos": "adj",
+   "lemma": "erfreut",
+   "preps": [
+    "über+A"
+   ],
+   "family": "freuen"
+  },
+  {
+   "id": "a281",
+   "pos": "adj",
+   "lemma": "freundlich",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n282",
+   "pos": "noun",
+   "lemma": "die Freundschaft",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a283",
+   "pos": "adj",
+   "lemma": "froh",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v284",
+   "pos": "verb",
+   "lemma": "sich fürchten",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n285",
+   "pos": "noun",
+   "lemma": "die Furcht",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n286",
+   "pos": "noun",
+   "lemma": "die Gefahr",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a287",
+   "pos": "adj",
+   "lemma": "gefährlich",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v288",
+   "pos": "verb",
+   "lemma": "gefallen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n289",
+   "pos": "noun",
+   "lemma": "der Gefallen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v290",
+   "pos": "verb",
+   "lemma": "gelten",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n291",
+   "pos": "noun",
+   "lemma": "die Gültigkeit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a292",
+   "pos": "adj",
+   "lemma": "gültig",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a293",
+   "pos": "adj",
+   "lemma": "gerührt",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a294",
+   "pos": "adj",
+   "lemma": "gespannt",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v295",
+   "pos": "verb",
+   "lemma": "gewinnen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n296",
+   "pos": "noun",
+   "lemma": "der Gewinn",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v297",
+   "pos": "verb",
+   "lemma": "sich gewöhnen",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n298",
+   "pos": "noun",
+   "lemma": "die Gewöhnung",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "a299",
+   "pos": "adj",
+   "lemma": "gewöhnt",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "v300",
+   "pos": "verb",
+   "lemma": "glauben",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n301",
+   "pos": "noun",
+   "lemma": "der Glaube",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n302",
+   "pos": "noun",
+   "lemma": "die Gleichgültigkeit",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a303",
+   "pos": "adj",
+   "lemma": "gleichgültig",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a304",
+   "pos": "adj",
+   "lemma": "glücklich",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v305",
+   "pos": "verb",
+   "lemma": "gratulieren",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n306",
+   "pos": "noun",
+   "lemma": "die Gratulation",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v307",
+   "pos": "verb",
+   "lemma": "greifen",
+   "preps": [
+    "nach+D",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n308",
+   "pos": "noun",
+   "lemma": "der Griff",
+   "preps": [
+    "nach+D",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a309",
+   "pos": "adj",
+   "lemma": "gut",
+   "preps": [
+    "in+D",
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n310",
+   "pos": "noun",
+   "lemma": "die Haltung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v311",
+   "pos": "verb",
+   "lemma": "handeln",
+   "preps": [
+    "von+D",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n312",
+   "pos": "noun",
+   "lemma": "der Handel",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v313",
+   "pos": "verb",
+   "lemma": "sich handeln",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "v314",
+   "pos": "verb",
+   "lemma": "helfen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n315",
+   "pos": "noun",
+   "lemma": "die Hilfe",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a316",
+   "pos": "adj",
+   "lemma": "behilflich",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n317",
+   "pos": "noun",
+   "lemma": "die Herausforderung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a318",
+   "pos": "adj",
+   "lemma": "herausfordernd",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v319",
+   "pos": "verb",
+   "lemma": "hinausgehen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a320",
+   "pos": "adj",
+   "lemma": "hinausgehend",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v321",
+   "pos": "verb",
+   "lemma": "hinweisen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n322",
+   "pos": "noun",
+   "lemma": "der Hinweis",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v323",
+   "pos": "verb",
+   "lemma": "sich hinwegsetzen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v324",
+   "pos": "verb",
+   "lemma": "hoffen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n325",
+   "pos": "noun",
+   "lemma": "die Hoffnung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v326",
+   "pos": "verb",
+   "lemma": "sich identifizieren",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n327",
+   "pos": "noun",
+   "lemma": "die Identifikation",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a328",
+   "pos": "adj",
+   "lemma": "identifiziert",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v329",
+   "pos": "verb",
+   "lemma": "sich informieren",
+   "preps": [
+    "über+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n330",
+   "pos": "noun",
+   "lemma": "die Information",
+   "preps": [
+    "über+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a331",
+   "pos": "adj",
+   "lemma": "informiert",
+   "preps": [
+    "über+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v332",
+   "pos": "verb",
+   "lemma": "inspirieren",
+   "preps": [
+    "zu+D"
+   ],
+   "note": "The table writes “inspizieren” (probably a typo)."
+  },
+  {
+   "id": "n333",
+   "pos": "noun",
+   "lemma": "die Inspiration",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v334",
+   "pos": "verb",
+   "lemma": "sich integrieren",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n335",
+   "pos": "noun",
+   "lemma": "die Integration",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "a336",
+   "pos": "adj",
+   "lemma": "integriert",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v337",
+   "pos": "verb",
+   "lemma": "sich interessieren",
+   "preps": [
+    "für+A"
+   ],
+   "family": "interessieren"
+  },
+  {
+   "id": "n338",
+   "pos": "noun",
+   "lemma": "das Interesse",
+   "preps": [
+    "für+A",
+    "an+D"
+   ],
+   "family": "interessieren"
+  },
+  {
+   "id": "a339",
+   "pos": "adj",
+   "lemma": "interessiert",
+   "preps": [
+    "an+D"
+   ],
+   "family": "interessieren"
+  },
+  {
+   "id": "v340",
+   "pos": "verb",
+   "lemma": "investieren",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n341",
+   "pos": "noun",
+   "lemma": "die Investition",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n342",
+   "pos": "noun",
+   "lemma": "die Irritation",
+   "preps": [
+    "von+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "a343",
+   "pos": "adj",
+   "lemma": "irritiert",
+   "preps": [
+    "von+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "v344",
+   "pos": "verb",
+   "lemma": "kämpfen",
+   "preps": [
+    "für+A",
+    "gegen+A",
+    "mit+D",
+    "um+A"
+   ]
+  },
+  {
+   "id": "n345",
+   "pos": "noun",
+   "lemma": "der Kampf",
+   "preps": [
+    "für+A",
+    "gegen+A",
+    "mit+D",
+    "um+A"
+   ]
+  },
+  {
+   "id": "v346",
+   "pos": "verb",
+   "lemma": "klagen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v347",
+   "pos": "verb",
+   "lemma": "klingen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n348",
+   "pos": "noun",
+   "lemma": "der Klang",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v349",
+   "pos": "verb",
+   "lemma": "kommunizieren",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "n350",
+   "pos": "noun",
+   "lemma": "die Kommunikation",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "v351",
+   "pos": "verb",
+   "lemma": "(sich) konfrontieren",
+   "preps": [
+    "mit+D"
+   ],
+   "note": "The table writes “sich konfrontierten” (typo)."
+  },
+  {
+   "id": "n352",
+   "pos": "noun",
+   "lemma": "die Konfrontation",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a353",
+   "pos": "adj",
+   "lemma": "konfrontiert",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v354",
+   "pos": "verb",
+   "lemma": "sich konzentrieren",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n355",
+   "pos": "noun",
+   "lemma": "die Konzentration",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a356",
+   "pos": "adj",
+   "lemma": "konzentriert",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n357",
+   "pos": "noun",
+   "lemma": "die Kritik",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a358",
+   "pos": "adj",
+   "lemma": "kritisch",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "n359",
+   "pos": "noun",
+   "lemma": "die Liebe",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a360",
+   "pos": "adj",
+   "lemma": "lieb",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v361",
+   "pos": "verb",
+   "lemma": "mangeln",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n362",
+   "pos": "noun",
+   "lemma": "der Mangel",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v363",
+   "pos": "verb",
+   "lemma": "sich melden",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a364",
+   "pos": "adj",
+   "lemma": "gemeldet",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v365",
+   "pos": "verb",
+   "lemma": "messen",
+   "preps": [
+    "an+D"
+   ],
+   "family": "messen"
+  },
+  {
+   "id": "a366",
+   "pos": "adj",
+   "lemma": "gemessen",
+   "preps": [
+    "an+D",
+    "mit+D"
+   ],
+   "family": "messen"
+  },
+  {
+   "id": "v367",
+   "pos": "verb",
+   "lemma": "sich messen",
+   "preps": [
+    "mit+D"
+   ],
+   "family": "messen"
+  },
+  {
+   "id": "n368",
+   "pos": "noun",
+   "lemma": "das Misstrauen",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a369",
+   "pos": "adj",
+   "lemma": "misstrauisch",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "v370",
+   "pos": "verb",
+   "lemma": "motivieren",
+   "preps": [
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "n371",
+   "pos": "noun",
+   "lemma": "die Motivation",
+   "preps": [
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "a372",
+   "pos": "adj",
+   "lemma": "motiviert",
+   "preps": [
+    "zu+D",
+    "für+A"
+   ]
+  },
+  {
+   "id": "v373",
+   "pos": "verb",
+   "lemma": "nachfragen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n374",
+   "pos": "noun",
+   "lemma": "die Nachfrage",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "a375",
+   "pos": "adj",
+   "lemma": "nachgefragt",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n376",
+   "pos": "noun",
+   "lemma": "der Neid",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a377",
+   "pos": "adj",
+   "lemma": "neidisch",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v378",
+   "pos": "verb",
+   "lemma": "neigen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n379",
+   "pos": "noun",
+   "lemma": "die Neigung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a380",
+   "pos": "adj",
+   "lemma": "nett",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n381",
+   "pos": "noun",
+   "lemma": "die Neugier",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n382",
+   "pos": "noun",
+   "lemma": "die Neugierde",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a383",
+   "pos": "adj",
+   "lemma": "neugierig",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n384",
+   "pos": "noun",
+   "lemma": "die Notwendigkeit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a385",
+   "pos": "adj",
+   "lemma": "notwendig",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v386",
+   "pos": "verb",
+   "lemma": "nützen",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n387",
+   "pos": "noun",
+   "lemma": "der Nutzen",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a388",
+   "pos": "adj",
+   "lemma": "nützlich",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v389",
+   "pos": "verb",
+   "lemma": "meinen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n390",
+   "pos": "noun",
+   "lemma": "die Meinung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v391",
+   "pos": "verb",
+   "lemma": "sich öffnen",
+   "preps": [
+    "für+A",
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "n392",
+   "pos": "noun",
+   "lemma": "die Offenheit",
+   "preps": [
+    "für+A",
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a393",
+   "pos": "adj",
+   "lemma": "offen",
+   "preps": [
+    "für+A",
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "v394",
+   "pos": "verb",
+   "lemma": "sich orientieren",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n395",
+   "pos": "noun",
+   "lemma": "die Orientierung",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v396",
+   "pos": "verb",
+   "lemma": "passen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a397",
+   "pos": "adj",
+   "lemma": "passend",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v398",
+   "pos": "verb",
+   "lemma": "plädieren",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n399",
+   "pos": "noun",
+   "lemma": "das Plädoyer",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v400",
+   "pos": "verb",
+   "lemma": "profitieren",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v401",
+   "pos": "verb",
+   "lemma": "protestieren",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "n402",
+   "pos": "noun",
+   "lemma": "der Protest",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v403",
+   "pos": "verb",
+   "lemma": "punkten",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v404",
+   "pos": "verb",
+   "lemma": "(he)rangehen",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "v405",
+   "pos": "verb",
+   "lemma": "raten",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n406",
+   "pos": "noun",
+   "lemma": "der Rat",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v407",
+   "pos": "verb",
+   "lemma": "reagieren",
+   "preps": [
+    "auf+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n408",
+   "pos": "noun",
+   "lemma": "die Reaktion",
+   "preps": [
+    "auf+A",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n409",
+   "pos": "noun",
+   "lemma": "das Recht",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v410",
+   "pos": "verb",
+   "lemma": "reden",
+   "preps": [
+    "von+D",
+    "über+A"
+   ],
+   "family": "sprechen"
+  },
+  {
+   "id": "n411",
+   "pos": "noun",
+   "lemma": "die Rede",
+   "preps": [
+    "von+D",
+    "über+A"
+   ],
+   "family": "sprechen"
+  },
+  {
+   "id": "n412",
+   "pos": "noun",
+   "lemma": "der Reichtum",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "a413",
+   "pos": "adj",
+   "lemma": "reich",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v414",
+   "pos": "verb",
+   "lemma": "reizen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n415",
+   "pos": "noun",
+   "lemma": "der Reiz",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n416",
+   "pos": "noun",
+   "lemma": "der Respekt",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v417",
+   "pos": "verb",
+   "lemma": "(sich) retten",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n418",
+   "pos": "noun",
+   "lemma": "die Rettung",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v419",
+   "pos": "verb",
+   "lemma": "sich richten",
+   "preps": [
+    "an+A"
+   ],
+   "zh": "面向，瞄准"
+  },
+  {
+   "id": "a420",
+   "pos": "adj",
+   "lemma": "gerichtet",
+   "preps": [
+    "an+A"
+   ],
+   "zh": "面向，瞄准"
+  },
+  {
+   "id": "v421",
+   "pos": "verb",
+   "lemma": "sagen",
+   "preps": [
+    "zu+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "n422",
+   "pos": "noun",
+   "lemma": "der Schaden",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "损伤，损失，有害"
+  },
+  {
+   "id": "a423",
+   "pos": "adj",
+   "lemma": "schädlich",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "损伤，损失，有害"
+  },
+  {
+   "id": "v424",
+   "pos": "verb",
+   "lemma": "sich schämen",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "羞耻，惭愧"
+  },
+  {
+   "id": "n425",
+   "pos": "noun",
+   "lemma": "die Scham",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v426",
+   "pos": "verb",
+   "lemma": "scheitern",
+   "preps": [
+    "an+D"
+   ],
+   "zh": "失败；落空，搁浅，遇难"
+  },
+  {
+   "id": "v427",
+   "pos": "verb",
+   "lemma": "schließen",
+   "preps": [
+    "auf+A"
+   ],
+   "zh": "根据……得出结论"
+  },
+  {
+   "id": "v428",
+   "pos": "verb",
+   "lemma": "schmecken",
+   "preps": [
+    "nach+D"
+   ],
+   "zh": "尝起来像"
+  },
+  {
+   "id": "n429",
+   "pos": "noun",
+   "lemma": "der Geschmack",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v430",
+   "pos": "verb",
+   "lemma": "schreiben",
+   "preps": [
+    "an+A"
+   ],
+   "zh": "给……写信／邮件／SNS"
+  },
+  {
+   "id": "n431",
+   "pos": "noun",
+   "lemma": "das Schreiben",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n432",
+   "pos": "noun",
+   "lemma": "die Schuld",
+   "preps": [
+    "an+D"
+   ],
+   "zh": "责任归咎于"
+  },
+  {
+   "id": "a433",
+   "pos": "adj",
+   "lemma": "schuld",
+   "preps": [
+    "an+D"
+   ],
+   "zh": "责任归咎于"
+  },
+  {
+   "id": "v434",
+   "pos": "verb",
+   "lemma": "sensibilisieren",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "对……敏感"
+  },
+  {
+   "id": "n435",
+   "pos": "noun",
+   "lemma": "die Sensibilität",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "对……敏感"
+  },
+  {
+   "id": "a436",
+   "pos": "adj",
+   "lemma": "sensibel",
+   "preps": [
+    "für+A"
+   ],
+   "zh": "对……敏感"
+  },
+  {
+   "id": "n437",
+   "pos": "noun",
+   "lemma": "die Sicherheit",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "a438",
+   "pos": "adj",
+   "lemma": "sicher",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v439",
+   "pos": "verb",
+   "lemma": "siegen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n440",
+   "pos": "noun",
+   "lemma": "der Sieg",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n441",
+   "pos": "noun",
+   "lemma": "die Skepsis",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a442",
+   "pos": "adj",
+   "lemma": "skeptisch",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "v443",
+   "pos": "verb",
+   "lemma": "sich sorgen",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "n444",
+   "pos": "noun",
+   "lemma": "die Sorge",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "a445",
+   "pos": "adj",
+   "lemma": "besorgt",
+   "preps": [
+    "um+A"
+   ]
+  },
+  {
+   "id": "v446",
+   "pos": "verb",
+   "lemma": "sich spezialisieren",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n447",
+   "pos": "noun",
+   "lemma": "die Spezialisierung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a448",
+   "pos": "adj",
+   "lemma": "spezialisiert",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v449",
+   "pos": "verb",
+   "lemma": "sprechen",
+   "preps": [
+    "über+A",
+    "mit+D",
+    "von+D"
+   ],
+   "family": "sprechen"
+  },
+  {
+   "id": "n450",
+   "pos": "noun",
+   "lemma": "das Gespräch",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ],
+   "family": "sprechen"
+  },
+  {
+   "id": "v451",
+   "pos": "verb",
+   "lemma": "spielen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n452",
+   "pos": "noun",
+   "lemma": "das Spiel",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v453",
+   "pos": "verb",
+   "lemma": "sterben",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v454",
+   "pos": "verb",
+   "lemma": "stimmen",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n455",
+   "pos": "noun",
+   "lemma": "die Stimme",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n456",
+   "pos": "noun",
+   "lemma": "der Stolz",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a457",
+   "pos": "adj",
+   "lemma": "stolz",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v458",
+   "pos": "verb",
+   "lemma": "(sich) streiten",
+   "preps": [
+    "über+A",
+    "um+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n459",
+   "pos": "noun",
+   "lemma": "der Streit",
+   "preps": [
+    "über+A",
+    "um+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v460",
+   "pos": "verb",
+   "lemma": "suchen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n461",
+   "pos": "noun",
+   "lemma": "die Suche",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n462",
+   "pos": "noun",
+   "lemma": "das Talent",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a463",
+   "pos": "adj",
+   "lemma": "talentiert",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v464",
+   "pos": "verb",
+   "lemma": "tauschen",
+   "preps": [
+    "gegen+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n465",
+   "pos": "noun",
+   "lemma": "der Tausch",
+   "preps": [
+    "gegen+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v466",
+   "pos": "verb",
+   "lemma": "teilhaben",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n467",
+   "pos": "noun",
+   "lemma": "die Teilhabe",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v468",
+   "pos": "verb",
+   "lemma": "teilnehmen",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n469",
+   "pos": "noun",
+   "lemma": "die Teilnahme",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v470",
+   "pos": "verb",
+   "lemma": "telefonieren",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n471",
+   "pos": "noun",
+   "lemma": "das Telefonat",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v472",
+   "pos": "verb",
+   "lemma": "tendieren",
+   "preps": [
+    "zu+D"
+   ],
+   "zh": "趋向"
+  },
+  {
+   "id": "n473",
+   "pos": "noun",
+   "lemma": "die Tendenz",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v474",
+   "pos": "verb",
+   "lemma": "trauern",
+   "preps": [
+    "um+A"
+   ],
+   "family": "trauer"
+  },
+  {
+   "id": "n475",
+   "pos": "noun",
+   "lemma": "die Trauer",
+   "preps": [
+    "um+A",
+    "über+A"
+   ],
+   "family": "trauer"
+  },
+  {
+   "id": "a476",
+   "pos": "adj",
+   "lemma": "traurig",
+   "preps": [
+    "über+A"
+   ],
+   "family": "trauer"
+  },
+  {
+   "id": "v477",
+   "pos": "verb",
+   "lemma": "träumen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n478",
+   "pos": "noun",
+   "lemma": "der Traum",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v479",
+   "pos": "verb",
+   "lemma": "sich treffen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n480",
+   "pos": "noun",
+   "lemma": "das Treffen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v481",
+   "pos": "verb",
+   "lemma": "(sich) trennen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n482",
+   "pos": "noun",
+   "lemma": "die Trennung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a483",
+   "pos": "adj",
+   "lemma": "getrennt",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a484",
+   "pos": "adj",
+   "lemma": "typisch",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n485",
+   "pos": "noun",
+   "lemma": "der Überblick",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a486",
+   "pos": "adj",
+   "lemma": "überrascht",
+   "preps": [
+    "von+D",
+    "über+A"
+   ],
+   "family": "überrascht"
+  },
+  {
+   "id": "n487",
+   "pos": "noun",
+   "lemma": "die Überraschung",
+   "preps": [
+    "über+A"
+   ],
+   "family": "überrascht"
+  },
+  {
+   "id": "v488",
+   "pos": "verb",
+   "lemma": "übersetzen",
+   "preps": [
+    "aus+D",
+    "in+A"
+   ]
+  },
+  {
+   "id": "n489",
+   "pos": "noun",
+   "lemma": "die Übersetzung",
+   "preps": [
+    "aus+D",
+    "in+A"
+   ]
+  },
+  {
+   "id": "a490",
+   "pos": "adj",
+   "lemma": "übersetzt",
+   "preps": [
+    "aus+D",
+    "in+A"
+   ]
+  },
+  {
+   "id": "v491",
+   "pos": "verb",
+   "lemma": "sich übertragen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n492",
+   "pos": "noun",
+   "lemma": "die Übertragung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v493",
+   "pos": "verb",
+   "lemma": "(sich) überzeugen",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "a494",
+   "pos": "adj",
+   "lemma": "überzeugt",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v495",
+   "pos": "verb",
+   "lemma": "umgehen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n496",
+   "pos": "noun",
+   "lemma": "der Umgang",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v497",
+   "pos": "verb",
+   "lemma": "umschulen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n498",
+   "pos": "noun",
+   "lemma": "die Umschulung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v499",
+   "pos": "verb",
+   "lemma": "sich umsehen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v500",
+   "pos": "verb",
+   "lemma": "umsteigen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n501",
+   "pos": "noun",
+   "lemma": "der Umstieg",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v502",
+   "pos": "verb",
+   "lemma": "(sich) umstellen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n503",
+   "pos": "noun",
+   "lemma": "die Umstellung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v504",
+   "pos": "verb",
+   "lemma": "unterbrechen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n505",
+   "pos": "noun",
+   "lemma": "die Unterbrechung",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v506",
+   "pos": "verb",
+   "lemma": "sich unterhalten",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n507",
+   "pos": "noun",
+   "lemma": "die Unterhaltung",
+   "preps": [
+    "über+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v508",
+   "pos": "verb",
+   "lemma": "sich unterscheiden",
+   "preps": [
+    "von+D",
+    "nach+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "n509",
+   "pos": "noun",
+   "lemma": "die Unterscheidung",
+   "preps": [
+    "von+D",
+    "nach+D",
+    "zwischen+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "a510",
+   "pos": "adj",
+   "lemma": "unterscheidbar",
+   "preps": [
+    "nach+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "n511",
+   "pos": "noun",
+   "lemma": "der Unterschied",
+   "preps": [
+    "zu+D",
+    "zwischen+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "a512",
+   "pos": "adj",
+   "lemma": "unterschiedlich",
+   "preps": [
+    "zu+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "v513",
+   "pos": "verb",
+   "lemma": "unterscheiden",
+   "preps": [
+    "zwischen+D"
+   ],
+   "family": "unterscheiden"
+  },
+  {
+   "id": "v514",
+   "pos": "verb",
+   "lemma": "unterstützen",
+   "preps": [
+    "bei+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n515",
+   "pos": "noun",
+   "lemma": "die Unterstützung",
+   "preps": [
+    "bei+D",
+    "durch+A"
+   ]
+  },
+  {
+   "id": "n516",
+   "pos": "noun",
+   "lemma": "die Ursache",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a517",
+   "pos": "adj",
+   "lemma": "ursächlich",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v518",
+   "pos": "verb",
+   "lemma": "sich verabreden",
+   "preps": [
+    "mit+D",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n519",
+   "pos": "noun",
+   "lemma": "die Verabredung",
+   "preps": [
+    "mit+D",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a520",
+   "pos": "adj",
+   "lemma": "verabredet",
+   "preps": [
+    "mit+D",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v521",
+   "pos": "verb",
+   "lemma": "sich verabschieden",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n522",
+   "pos": "noun",
+   "lemma": "die Verabschiedung",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "n523",
+   "pos": "noun",
+   "lemma": "die Verantwortung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a524",
+   "pos": "adj",
+   "lemma": "verantwortlich",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v525",
+   "pos": "verb",
+   "lemma": "verbinden",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n526",
+   "pos": "noun",
+   "lemma": "die Verbindung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a527",
+   "pos": "adj",
+   "lemma": "verbunden",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v528",
+   "pos": "verb",
+   "lemma": "verfügen",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n529",
+   "pos": "noun",
+   "lemma": "die Verfügbarkeit",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "v530",
+   "pos": "verb",
+   "lemma": "verführen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n531",
+   "pos": "noun",
+   "lemma": "die Verführung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v532",
+   "pos": "verb",
+   "lemma": "vergleichen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n533",
+   "pos": "noun",
+   "lemma": "der Vergleich",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a534",
+   "pos": "adj",
+   "lemma": "vergleichbar",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a535",
+   "pos": "adj",
+   "lemma": "verglichen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v536",
+   "pos": "verb",
+   "lemma": "sich verhalten",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "n537",
+   "pos": "noun",
+   "lemma": "das Verhalten",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "n538",
+   "pos": "noun",
+   "lemma": "das Verhältnis",
+   "preps": [
+    "zwischen+D"
+   ]
+  },
+  {
+   "id": "v539",
+   "pos": "verb",
+   "lemma": "verhandeln",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "n540",
+   "pos": "noun",
+   "lemma": "die Verhandlung",
+   "preps": [
+    "mit+D",
+    "über+A"
+   ]
+  },
+  {
+   "id": "a541",
+   "pos": "adj",
+   "lemma": "verheiratet",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v542",
+   "pos": "verb",
+   "lemma": "verknüpfen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n543",
+   "pos": "noun",
+   "lemma": "die Verknüpfung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a544",
+   "pos": "adj",
+   "lemma": "verknüpft",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v545",
+   "pos": "verb",
+   "lemma": "verlangen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n546",
+   "pos": "noun",
+   "lemma": "das Verlangen",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v547",
+   "pos": "verb",
+   "lemma": "sich verlieben",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "n548",
+   "pos": "noun",
+   "lemma": "die Verliebtheit",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "a549",
+   "pos": "adj",
+   "lemma": "verliebt",
+   "preps": [
+    "in+A"
+   ]
+  },
+  {
+   "id": "v550",
+   "pos": "verb",
+   "lemma": "sich verpflichten",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n551",
+   "pos": "noun",
+   "lemma": "die Verpflichtung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a552",
+   "pos": "adj",
+   "lemma": "verpflichtet",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a553",
+   "pos": "adj",
+   "lemma": "verrückt",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "v554",
+   "pos": "verb",
+   "lemma": "verschieben",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n555",
+   "pos": "noun",
+   "lemma": "die Verschiebung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a556",
+   "pos": "adj",
+   "lemma": "verschieden",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v557",
+   "pos": "verb",
+   "lemma": "sich versichern",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "n558",
+   "pos": "noun",
+   "lemma": "die Versicherung",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "a559",
+   "pos": "adj",
+   "lemma": "versichert",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v560",
+   "pos": "verb",
+   "lemma": "sich versöhnen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n561",
+   "pos": "noun",
+   "lemma": "die Versöhnung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a562",
+   "pos": "adj",
+   "lemma": "versöhnt",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v563",
+   "pos": "verb",
+   "lemma": "versorgen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n564",
+   "pos": "noun",
+   "lemma": "die Versorgung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a565",
+   "pos": "adj",
+   "lemma": "versorgt",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n566",
+   "pos": "noun",
+   "lemma": "das Verständnis",
+   "preps": [
+    "für+A"
+   ],
+   "family": "verstehen"
+  },
+  {
+   "id": "v567",
+   "pos": "verb",
+   "lemma": "verstehen",
+   "preps": [
+    "von+D"
+   ],
+   "family": "verstehen"
+  },
+  {
+   "id": "v568",
+   "pos": "verb",
+   "lemma": "vertragen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n569",
+   "pos": "noun",
+   "lemma": "die Verträglichkeit",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a570",
+   "pos": "adj",
+   "lemma": "verträglich",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v571",
+   "pos": "verb",
+   "lemma": "sich vorstellen",
+   "preps": [
+    "unter+D"
+   ]
+  },
+  {
+   "id": "v572",
+   "pos": "verb",
+   "lemma": "verstoßen",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "n573",
+   "pos": "noun",
+   "lemma": "der Verstoß",
+   "preps": [
+    "gegen+A"
+   ]
+  },
+  {
+   "id": "v574",
+   "pos": "verb",
+   "lemma": "vertrauen",
+   "preps": [
+    "auf+A",
+    "in+A"
+   ],
+   "family": "vertrauen"
+  },
+  {
+   "id": "n575",
+   "pos": "noun",
+   "lemma": "das Vertrauen",
+   "preps": [
+    "auf+A",
+    "in+A"
+   ],
+   "family": "vertrauen"
+  },
+  {
+   "id": "a576",
+   "pos": "adj",
+   "lemma": "vertraut",
+   "preps": [
+    "mit+D"
+   ],
+   "family": "vertrauen"
+  },
+  {
+   "id": "n577",
+   "pos": "noun",
+   "lemma": "die Verwandtschaft",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a578",
+   "pos": "adj",
+   "lemma": "verwandt",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v579",
+   "pos": "verb",
+   "lemma": "verwechseln",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n580",
+   "pos": "noun",
+   "lemma": "die Verwechslung",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a581",
+   "pos": "adj",
+   "lemma": "verwechselt",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v582",
+   "pos": "verb",
+   "lemma": "verweisen",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n583",
+   "pos": "noun",
+   "lemma": "der Verweis",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v584",
+   "pos": "verb",
+   "lemma": "verwenden",
+   "preps": [
+    "für+A",
+    "zu+D",
+    "bei+D",
+    "in+D"
+   ]
+  },
+  {
+   "id": "n585",
+   "pos": "noun",
+   "lemma": "die Verwendung",
+   "preps": [
+    "für+A",
+    "zu+D",
+    "bei+D",
+    "in+D"
+   ]
+  },
+  {
+   "id": "v586",
+   "pos": "verb",
+   "lemma": "verzichten",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n587",
+   "pos": "noun",
+   "lemma": "der Verzicht",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v588",
+   "pos": "verb",
+   "lemma": "verzweifeln",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "a589",
+   "pos": "adj",
+   "lemma": "verzweifelt",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "a590",
+   "pos": "adj",
+   "lemma": "voll",
+   "preps": [
+    "von+D"
+   ]
+  },
+  {
+   "id": "v591",
+   "pos": "verb",
+   "lemma": "sich vorbereiten",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n592",
+   "pos": "noun",
+   "lemma": "die Vorbereitung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a593",
+   "pos": "adj",
+   "lemma": "vorbereitet",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v594",
+   "pos": "verb",
+   "lemma": "vorkommen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n595",
+   "pos": "noun",
+   "lemma": "das Vorkommen",
+   "preps": [
+    "bei+D"
+   ]
+  },
+  {
+   "id": "v596",
+   "pos": "verb",
+   "lemma": "warnen",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "n597",
+   "pos": "noun",
+   "lemma": "die Warnung",
+   "preps": [
+    "vor+D"
+   ]
+  },
+  {
+   "id": "v598",
+   "pos": "verb",
+   "lemma": "warten",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n599",
+   "pos": "noun",
+   "lemma": "das Warten",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v600",
+   "pos": "verb",
+   "lemma": "weitergeben",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "n601",
+   "pos": "noun",
+   "lemma": "die Weitergabe",
+   "preps": [
+    "an+A"
+   ]
+  },
+  {
+   "id": "v602",
+   "pos": "verb",
+   "lemma": "werben",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n603",
+   "pos": "noun",
+   "lemma": "die Werbung",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v604",
+   "pos": "verb",
+   "lemma": "wetten",
+   "preps": [
+    "um+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n605",
+   "pos": "noun",
+   "lemma": "die Wette",
+   "preps": [
+    "um+A",
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n606",
+   "pos": "noun",
+   "lemma": "die Wichtigkeit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a607",
+   "pos": "adj",
+   "lemma": "wichtig",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "n608",
+   "pos": "noun",
+   "lemma": "der Widerspruch",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "v609",
+   "pos": "verb",
+   "lemma": "wirken",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "n610",
+   "pos": "noun",
+   "lemma": "die Wirkung",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v611",
+   "pos": "verb",
+   "lemma": "sich wohlfühlen",
+   "preps": [
+    "mit+D",
+    "bei+D"
+   ]
+  },
+  {
+   "id": "n612",
+   "pos": "noun",
+   "lemma": "der Wunsch",
+   "preps": [
+    "nach+D"
+   ]
+  },
+  {
+   "id": "n613",
+   "pos": "noun",
+   "lemma": "die Wut",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "a614",
+   "pos": "adj",
+   "lemma": "wütend",
+   "preps": [
+    "auf+A"
+   ]
+  },
+  {
+   "id": "v615",
+   "pos": "verb",
+   "lemma": "sich wundern",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n616",
+   "pos": "noun",
+   "lemma": "die Verwunderung",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "a617",
+   "pos": "adj",
+   "lemma": "verwundert",
+   "preps": [
+    "über+A"
+   ]
+  },
+  {
+   "id": "n618",
+   "pos": "noun",
+   "lemma": "die Zufriedenheit",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "a619",
+   "pos": "adj",
+   "lemma": "zufrieden",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n620",
+   "pos": "noun",
+   "lemma": "die Zugehörigkeit",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "a621",
+   "pos": "adj",
+   "lemma": "zugehörig",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n622",
+   "pos": "noun",
+   "lemma": "die Zuneigung",
+   "preps": [
+    "für+A",
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n623",
+   "pos": "noun",
+   "lemma": "die Zurückhaltung",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "a624",
+   "pos": "adj",
+   "lemma": "zurückhaltend",
+   "preps": [
+    "gegenüber+D"
+   ]
+  },
+  {
+   "id": "v625",
+   "pos": "verb",
+   "lemma": "zusammenarbeiten",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n626",
+   "pos": "noun",
+   "lemma": "die Zusammenarbeit",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v627",
+   "pos": "verb",
+   "lemma": "zusammenhängen",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "n628",
+   "pos": "noun",
+   "lemma": "der Zusammenhang",
+   "preps": [
+    "mit+D"
+   ]
+  },
+  {
+   "id": "v629",
+   "pos": "verb",
+   "lemma": "zustimmen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n630",
+   "pos": "noun",
+   "lemma": "die Zustimmung",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n631",
+   "pos": "noun",
+   "lemma": "die Zuständigkeit",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "a632",
+   "pos": "adj",
+   "lemma": "zuständig",
+   "preps": [
+    "für+A"
+   ]
+  },
+  {
+   "id": "v633",
+   "pos": "verb",
+   "lemma": "zweifeln",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "n634",
+   "pos": "noun",
+   "lemma": "der Zweifel",
+   "preps": [
+    "an+D"
+   ]
+  },
+  {
+   "id": "v635",
+   "pos": "verb",
+   "lemma": "zwingen",
+   "preps": [
+    "zu+D"
+   ]
+  },
+  {
+   "id": "n636",
+   "pos": "noun",
+   "lemma": "der Zwang",
+   "preps": [
+    "zu+D"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,5 @@
 {
  "meta": {
-  "source": "Klett, Kontext C1: Verbs, nouns, adjectives with prepositions",
   "rows": 330,
   "entryCount": 636,
   "counts": {
@@ -16,7 +15,8 @@
    "lemma": "abhängen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "取决于，依赖"
   },
   {
    "id": "n2",
@@ -24,7 +24,8 @@
    "lemma": "die Abhängigkeit",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "依赖，依赖性"
   },
   {
    "id": "a3",
@@ -32,7 +33,8 @@
    "lemma": "abhängig",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "依赖的，取决于……的"
   },
   {
    "id": "v4",
@@ -41,7 +43,8 @@
    "preps": [
     "von+D",
     "durch+A"
-   ]
+   ],
+   "zh": "使分心；转移（注意力）"
   },
   {
    "id": "n5",
@@ -50,7 +53,8 @@
    "preps": [
     "von+D",
     "durch+A"
-   ]
+   ],
+   "zh": "分心；消遣"
   },
   {
    "id": "a6",
@@ -59,7 +63,8 @@
    "preps": [
     "von+D",
     "durch+A"
-   ]
+   ],
+   "zh": "分心的"
   },
   {
    "id": "v7",
@@ -67,7 +72,8 @@
    "lemma": "(sich) abmelden",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "注销；退出登记；请假"
   },
   {
    "id": "n8",
@@ -75,7 +81,8 @@
    "lemma": "die Abmeldung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "注销；退订"
   },
   {
    "id": "a9",
@@ -83,7 +90,8 @@
    "lemma": "abgemeldet",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "已注销的"
   },
   {
    "id": "n10",
@@ -91,7 +99,8 @@
    "lemma": "die Abneigung",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "反感，厌恶"
   },
   {
    "id": "v11",
@@ -99,7 +108,8 @@
    "lemma": "absehen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "不考虑，放弃；预见"
   },
   {
    "id": "a12",
@@ -107,7 +117,8 @@
    "lemma": "abgesehen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "除……之外"
   },
   {
    "id": "v13",
@@ -115,7 +126,8 @@
    "lemma": "abweichen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "偏离，不同于"
   },
   {
    "id": "n14",
@@ -123,7 +135,8 @@
    "lemma": "die Abweichung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "偏差，偏离"
   },
   {
    "id": "a15",
@@ -131,7 +144,8 @@
    "lemma": "abweichend",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "偏离的，不同的"
   },
   {
    "id": "v16",
@@ -139,7 +153,8 @@
    "lemma": "abzielen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "以……为目标，旨在"
   },
   {
    "id": "n17",
@@ -148,7 +163,8 @@
    "preps": [
     "auf+A",
     "gegen+A"
-   ]
+   ],
+   "zh": "过敏"
   },
   {
    "id": "a18",
@@ -157,7 +173,8 @@
    "preps": [
     "auf+A",
     "gegen+A"
-   ]
+   ],
+   "zh": "过敏的"
   },
   {
    "id": "n19",
@@ -165,7 +182,8 @@
    "lemma": "die Alternative",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "替代方案，选择"
   },
   {
    "id": "a20",
@@ -173,7 +191,8 @@
    "lemma": "alternativ",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "替代的，另类的"
   },
   {
    "id": "v21",
@@ -181,7 +200,8 @@
    "lemma": "ändern",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "改变，修改"
   },
   {
    "id": "n22",
@@ -189,7 +209,8 @@
    "lemma": "die Änderung",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "更改，变化"
   },
   {
    "id": "v23",
@@ -198,7 +219,8 @@
    "preps": [
     "mit+D",
     "bei+D"
-   ]
+   ],
+   "zh": "开始"
   },
   {
    "id": "a24",
@@ -207,7 +229,8 @@
    "preps": [
     "mit+D",
     "bei+D"
-   ]
+   ],
+   "zh": "已开始的"
   },
   {
    "id": "n25",
@@ -215,7 +238,8 @@
    "lemma": "die Anfälligkeit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "易感性，脆弱性"
   },
   {
    "id": "a26",
@@ -223,7 +247,8 @@
    "lemma": "anfällig",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "易受……影响的，易患……的"
   },
   {
    "id": "a27",
@@ -231,7 +256,8 @@
    "lemma": "angewiesen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "依赖于，不得不靠"
   },
   {
    "id": "a28",
@@ -239,7 +265,8 @@
    "lemma": "angetan",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "对……有好感，被……吸引"
   },
   {
    "id": "v29",
@@ -247,7 +274,8 @@
    "lemma": "sich ängstigen",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "害怕，担心"
   },
   {
    "id": "n30",
@@ -255,7 +283,8 @@
    "lemma": "die Angst",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "恐惧，害怕"
   },
   {
    "id": "v31",
@@ -263,7 +292,8 @@
    "lemma": "ankämpfen",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "与……抗争"
   },
   {
    "id": "v32",
@@ -272,7 +302,8 @@
    "preps": [
     "bei+D",
     "für+A"
-   ]
+   ],
+   "zh": "报名；登记；预约"
   },
   {
    "id": "n33",
@@ -281,7 +312,8 @@
    "preps": [
     "bei+D",
     "für+A"
-   ]
+   ],
+   "zh": "报名；登记"
   },
   {
    "id": "a34",
@@ -290,7 +322,8 @@
    "preps": [
     "bei+D",
     "für+A"
-   ]
+   ],
+   "zh": "已报名的，已登记的"
   },
   {
    "id": "v35",
@@ -298,7 +331,8 @@
    "lemma": "(sich) anpassen",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "适应；调整"
   },
   {
    "id": "n36",
@@ -306,7 +340,8 @@
    "lemma": "die Anpassung",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "适应；调整"
   },
   {
    "id": "a37",
@@ -314,7 +349,8 @@
    "lemma": "angepasst",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "适应的，调整过的"
   },
   {
    "id": "v38",
@@ -322,7 +358,8 @@
    "lemma": "anrufen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "打电话给"
   },
   {
    "id": "n39",
@@ -330,7 +367,8 @@
    "lemma": "der Anruf",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "电话，来电"
   },
   {
    "id": "n40",
@@ -338,7 +376,8 @@
    "lemma": "das Ansehen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "声望，威信"
   },
   {
    "id": "a41",
@@ -346,7 +385,8 @@
    "lemma": "angesehen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "受尊敬的，有声望的"
   },
   {
    "id": "v42",
@@ -355,7 +395,8 @@
    "preps": [
     "bei+D",
     "an+D"
-   ]
+   ],
+   "zh": "使定居；安置，设立（企业）"
   },
   {
    "id": "n43",
@@ -364,7 +405,8 @@
    "preps": [
     "bei+D",
     "an+D"
-   ]
+   ],
+   "zh": "定居；落户；（企业）入驻"
   },
   {
    "id": "a44",
@@ -373,7 +415,8 @@
    "preps": [
     "bei+D",
     "an+D"
-   ]
+   ],
+   "zh": "位于……的，设在……的"
   },
   {
    "id": "n45",
@@ -381,7 +424,8 @@
    "lemma": "der Anspruch",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "要求；权利"
   },
   {
    "id": "n46",
@@ -389,7 +433,8 @@
    "lemma": "die Anstellung",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "聘用，职位"
   },
   {
    "id": "a47",
@@ -397,7 +442,8 @@
    "lemma": "angestellt",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "受雇的"
   },
   {
    "id": "v48",
@@ -405,7 +451,8 @@
    "lemma": "antworten",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "回答，回复"
   },
   {
    "id": "n49",
@@ -413,7 +460,8 @@
    "lemma": "die Antwort",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "答复，回答"
   },
   {
    "id": "n50",
@@ -421,7 +469,8 @@
    "lemma": "die Anwesenheit",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "在场，出席"
   },
   {
    "id": "a51",
@@ -429,7 +478,8 @@
    "lemma": "anwesend",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "在场的，出席的"
   },
   {
    "id": "v52",
@@ -437,7 +487,8 @@
    "lemma": "appellieren",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "呼吁，诉诸"
   },
   {
    "id": "n53",
@@ -445,7 +496,8 @@
    "lemma": "der Appell",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "呼吁"
   },
   {
    "id": "v54",
@@ -454,7 +506,8 @@
    "preps": [
     "für+A",
     "gegen+A"
-   ]
+   ],
+   "zh": "论证，辩论"
   },
   {
    "id": "n55",
@@ -463,7 +516,8 @@
    "preps": [
     "für+A",
     "gegen+A"
-   ]
+   ],
+   "zh": "论据，论点"
   },
   {
    "id": "v56",
@@ -472,7 +526,8 @@
    "preps": [
     "an+D",
     "bei+D"
-   ]
+   ],
+   "zh": "工作；从事"
   },
   {
    "id": "n57",
@@ -481,7 +536,8 @@
    "preps": [
     "an+D",
     "bei+D"
-   ]
+   ],
+   "zh": "工作；作品"
   },
   {
    "id": "v58",
@@ -489,7 +545,8 @@
    "lemma": "sich ärgern",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "生气，恼火"
   },
   {
    "id": "n59",
@@ -497,7 +554,8 @@
    "lemma": "der Ärger",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "愤怒，烦恼"
   },
   {
    "id": "a60",
@@ -505,7 +563,8 @@
    "lemma": "verärgert",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "生气的，恼火的"
   },
   {
    "id": "a61",
@@ -513,7 +572,8 @@
    "lemma": "arm",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "贫乏的，缺少……的"
   },
   {
    "id": "v62",
@@ -521,7 +581,8 @@
    "lemma": "assoziieren",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "联想"
   },
   {
    "id": "n63",
@@ -529,7 +590,8 @@
    "lemma": "die Assoziation",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "联想"
   },
   {
    "id": "v64",
@@ -537,7 +599,8 @@
    "lemma": "auffordern",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "要求，邀请"
   },
   {
    "id": "n65",
@@ -545,7 +608,8 @@
    "lemma": "die Aufforderung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "要求，请求"
   },
   {
    "id": "a66",
@@ -553,7 +617,8 @@
    "lemma": "aufgefordert",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "被要求的"
   },
   {
    "id": "n67",
@@ -561,7 +626,8 @@
    "lemma": "die Aufgeschlossenheit",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "开放，开明"
   },
   {
    "id": "a68",
@@ -569,7 +635,8 @@
    "lemma": "aufgeschlossen",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "思想开放的"
   },
   {
    "id": "v69",
@@ -577,7 +644,8 @@
    "lemma": "sich aufregen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "激动，生气"
   },
   {
    "id": "n70",
@@ -585,7 +653,8 @@
    "lemma": "die Aufregung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "激动，兴奋"
   },
   {
    "id": "a71",
@@ -593,7 +662,8 @@
    "lemma": "aufgeregt",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "激动的，紧张的"
   },
   {
    "id": "v72",
@@ -601,7 +671,8 @@
    "lemma": "ausbrechen",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "爆发；逃出"
   },
   {
    "id": "n73",
@@ -609,7 +680,8 @@
    "lemma": "der Ausbruch",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "爆发；逃脱"
   },
   {
    "id": "a74",
@@ -617,7 +689,8 @@
    "lemma": "ausgebrochen",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "已爆发的"
   },
   {
    "id": "v75",
@@ -625,7 +698,8 @@
    "lemma": "sich auseinandersetzen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "深入探讨；与……争论"
   },
   {
    "id": "n76",
@@ -633,7 +707,8 @@
    "lemma": "die Auseinandersetzung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "争论；探讨"
   },
   {
    "id": "v77",
@@ -641,7 +716,8 @@
    "lemma": "ausgehen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "出发（假设）；出门"
   },
   {
    "id": "a78",
@@ -649,7 +725,8 @@
    "lemma": "ausgehend",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "从……出发的"
   },
   {
    "id": "v79",
@@ -657,7 +734,8 @@
    "lemma": "äußern",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "表达，发表"
   },
   {
    "id": "n80",
@@ -665,7 +743,8 @@
    "lemma": "die Äußerung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "言论，表态"
   },
   {
    "id": "v81",
@@ -673,7 +752,8 @@
    "lemma": "ausgeben",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "花费（钱）"
   },
   {
    "id": "n82",
@@ -681,7 +761,8 @@
    "lemma": "die Ausgabe",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "开支；版本"
   },
   {
    "id": "v83",
@@ -689,7 +770,8 @@
    "lemma": "sich ausruhen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "休息"
   },
   {
    "id": "n84",
@@ -697,7 +779,8 @@
    "lemma": "die Ruhe",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "安静；休息"
   },
   {
    "id": "a85",
@@ -705,7 +788,8 @@
    "lemma": "ausgeruht",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "休息好的"
   },
   {
    "id": "v86",
@@ -714,7 +798,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "交流"
   },
   {
    "id": "n87",
@@ -723,7 +808,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "交流，交换"
   },
   {
    "id": "n88",
@@ -731,7 +817,8 @@
    "lemma": "die Aussicht",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "前景；视野"
   },
   {
    "id": "v89",
@@ -739,7 +826,8 @@
    "lemma": "sich auswirken",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "产生影响"
   },
   {
    "id": "n90",
@@ -747,7 +835,8 @@
    "lemma": "die Auswirkung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "影响，后果"
   },
   {
    "id": "v91",
@@ -755,7 +844,8 @@
    "lemma": "sich auszeichnen",
    "preps": [
     "durch+A"
-   ]
+   ],
+   "zh": "以……著称，出众"
   },
   {
    "id": "a92",
@@ -763,7 +853,8 @@
    "lemma": "ausgezeichnet",
    "preps": [
     "durch+A"
-   ]
+   ],
+   "zh": "优秀的，杰出的"
   },
   {
    "id": "n93",
@@ -771,7 +862,8 @@
    "lemma": "die Auszeichnung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "奖励，荣誉"
   },
   {
    "id": "v94",
@@ -779,7 +871,8 @@
    "lemma": "basieren",
    "preps": [
     "auf+D"
-   ]
+   ],
+   "zh": "基于"
   },
   {
    "id": "a95",
@@ -787,7 +880,8 @@
    "lemma": "basierend",
    "preps": [
     "auf+D"
-   ]
+   ],
+   "zh": "基于……的"
   },
   {
    "id": "v96",
@@ -797,7 +891,8 @@
     "für+A",
     "bei+D"
    ],
-   "family": "dank"
+   "family": "dank",
+   "zh": "道谢"
   },
   {
    "id": "n97",
@@ -808,7 +903,8 @@
     "bei+D",
     "an+A"
    ],
-   "family": "dank"
+   "family": "dank",
+   "zh": "感谢"
   },
   {
    "id": "v98",
@@ -816,7 +912,8 @@
    "lemma": "bedeuten",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "意味着"
   },
   {
    "id": "n99",
@@ -824,7 +921,8 @@
    "lemma": "die Bedeutung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "意义；重要性"
   },
   {
    "id": "a100",
@@ -832,7 +930,8 @@
    "lemma": "bedeutend",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "重要的，显著的"
   },
   {
    "id": "a101",
@@ -840,7 +939,8 @@
    "lemma": "bedeutsam",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "意义重大的"
   },
   {
    "id": "n102",
@@ -848,7 +948,8 @@
    "lemma": "das Bedürfnis",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "需求"
   },
   {
    "id": "v103",
@@ -856,7 +957,8 @@
    "lemma": "sich befassen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "研究，处理"
   },
   {
    "id": "a104",
@@ -864,7 +966,8 @@
    "lemma": "befasst",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "从事……的，处理……的"
   },
   {
    "id": "v105",
@@ -872,7 +975,8 @@
    "lemma": "befreien",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "使解脱，解放"
   },
   {
    "id": "a106",
@@ -880,7 +984,8 @@
    "lemma": "frei",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "摆脱……的，免于……的"
   },
   {
    "id": "a107",
@@ -888,7 +993,8 @@
    "lemma": "befreundet",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "与……交好的"
   },
   {
    "id": "v108",
@@ -896,7 +1002,8 @@
    "lemma": "sich begeistern",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "对……着迷"
   },
   {
    "id": "n109",
@@ -904,7 +1011,8 @@
    "lemma": "die Begeisterung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "热情"
   },
   {
    "id": "a110",
@@ -912,7 +1020,8 @@
    "lemma": "begeistert",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "兴奋的，热情的"
   },
   {
    "id": "v111",
@@ -920,7 +1029,8 @@
    "lemma": "beginnen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "开始"
   },
   {
    "id": "n112",
@@ -928,7 +1038,8 @@
    "lemma": "der Beginn",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "开始"
   },
   {
    "id": "v113",
@@ -936,7 +1047,8 @@
    "lemma": "behandeln",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "处理；治疗；对待"
   },
   {
    "id": "n114",
@@ -944,7 +1056,8 @@
    "lemma": "die Behandlung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "处理；治疗"
   },
   {
    "id": "v115",
@@ -952,7 +1065,8 @@
    "lemma": "beitragen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "促成，贡献"
   },
   {
    "id": "n116",
@@ -960,7 +1074,8 @@
    "lemma": "der Beitrag",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "贡献；文章"
   },
   {
    "id": "a117",
@@ -971,7 +1086,8 @@
     "durch+A",
     "mit+D"
    ],
-   "family": "bekannt"
+   "family": "bekannt",
+   "zh": "著名的；熟悉的"
   },
   {
    "id": "n118",
@@ -980,7 +1096,8 @@
    "preps": [
     "mit+D"
    ],
-   "family": "bekannt"
+   "family": "bekannt",
+   "zh": "相识；熟人"
   },
   {
    "id": "v119",
@@ -988,7 +1105,8 @@
    "lemma": "sich beklagen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "抱怨"
   },
   {
    "id": "n120",
@@ -996,7 +1114,8 @@
    "lemma": "die Klage",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "抱怨；诉讼"
   },
   {
    "id": "v121",
@@ -1004,7 +1123,8 @@
    "lemma": "(sich) belohnen",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "奖励"
   },
   {
    "id": "n122",
@@ -1012,7 +1132,8 @@
    "lemma": "die Belohnung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "奖励"
   },
   {
    "id": "n123",
@@ -1020,7 +1141,8 @@
    "lemma": "die Beliebtheit",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "受欢迎程度"
   },
   {
    "id": "a124",
@@ -1028,7 +1150,8 @@
    "lemma": "beliebt",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "受欢迎的"
   },
   {
    "id": "v125",
@@ -1036,7 +1159,8 @@
    "lemma": "sich bemühen",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "努力，争取"
   },
   {
    "id": "n126",
@@ -1044,7 +1168,8 @@
    "lemma": "die Bemühung",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "努力"
   },
   {
    "id": "a127",
@@ -1052,7 +1177,8 @@
    "lemma": "bemüht",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "努力的，尽力的"
   },
   {
    "id": "n128",
@@ -1061,7 +1187,8 @@
    "preps": [
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "意愿，准备就绪"
   },
   {
    "id": "a129",
@@ -1070,7 +1197,8 @@
    "preps": [
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "准备好的，愿意的"
   },
   {
    "id": "v130",
@@ -1079,7 +1207,8 @@
    "preps": [
     "über+A",
     "von+D"
-   ]
+   ],
+   "zh": "报道，汇报"
   },
   {
    "id": "n131",
@@ -1088,7 +1217,8 @@
    "preps": [
     "über+A",
     "von+D"
-   ]
+   ],
+   "zh": "报告，报道"
   },
   {
    "id": "n132",
@@ -1096,7 +1226,8 @@
    "lemma": "die Berühmtheit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "名声；名人"
   },
   {
    "id": "a133",
@@ -1104,7 +1235,8 @@
    "lemma": "berühmt",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "著名的"
   },
   {
    "id": "v134",
@@ -1112,7 +1244,8 @@
    "lemma": "(sich) beschäftigen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "从事；忙于"
   },
   {
    "id": "n135",
@@ -1120,7 +1253,8 @@
    "lemma": "die Beschäftigung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "工作；活动"
   },
   {
    "id": "a136",
@@ -1128,7 +1262,8 @@
    "lemma": "beschäftigt",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "忙碌的"
   },
   {
    "id": "v137",
@@ -1137,7 +1272,8 @@
    "preps": [
     "über+A",
     "bei+D"
-   ]
+   ],
+   "zh": "投诉，抱怨"
   },
   {
    "id": "n138",
@@ -1146,7 +1282,8 @@
    "preps": [
     "über+A",
     "bei+D"
-   ]
+   ],
+   "zh": "投诉，抱怨"
   },
   {
    "id": "v139",
@@ -1154,7 +1291,8 @@
    "lemma": "bestellen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "订购"
   },
   {
    "id": "n140",
@@ -1162,7 +1300,8 @@
    "lemma": "die Bestellung",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "订单"
   },
   {
    "id": "a141",
@@ -1170,7 +1309,8 @@
    "lemma": "bestellt",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "已订购的"
   },
   {
    "id": "v142",
@@ -1178,7 +1318,8 @@
    "lemma": "sich beteiligen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参与"
   },
   {
    "id": "n143",
@@ -1186,7 +1327,8 @@
    "lemma": "die Beteiligung",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参与，参股"
   },
   {
    "id": "a144",
@@ -1194,7 +1336,8 @@
    "lemma": "beteiligt",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参与的"
   },
   {
    "id": "a145",
@@ -1202,7 +1345,8 @@
    "lemma": "betroffen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "受影响的；震惊的"
   },
   {
    "id": "n146",
@@ -1210,7 +1354,8 @@
    "lemma": "die Beunruhigung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "不安，担忧"
   },
   {
    "id": "a147",
@@ -1218,7 +1363,8 @@
    "lemma": "beunruhigt",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "不安的，担忧的"
   },
   {
    "id": "v148",
@@ -1229,7 +1375,8 @@
     "um+A",
     "auf+A",
     "bei+D"
-   ]
+   ],
+   "zh": "申请，应聘"
   },
   {
    "id": "n149",
@@ -1240,7 +1387,8 @@
     "um+A",
     "auf+A",
     "bei+D"
-   ]
+   ],
+   "zh": "申请，应聘"
   },
   {
    "id": "n150",
@@ -1248,7 +1396,8 @@
    "lemma": "die Bezeichnung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "名称，称呼"
   },
   {
    "id": "a151",
@@ -1256,7 +1405,8 @@
    "lemma": "bezeichnend",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "典型的，有代表性的"
   },
   {
    "id": "v152",
@@ -1264,7 +1414,8 @@
    "lemma": "sich beziehen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "涉及，参照"
   },
   {
    "id": "n153",
@@ -1272,7 +1423,8 @@
    "lemma": "der Bezug",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "关系，参照"
   },
   {
    "id": "v154",
@@ -1280,7 +1432,8 @@
    "lemma": "bitten",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "请求"
   },
   {
    "id": "n155",
@@ -1288,7 +1441,8 @@
    "lemma": "die Bitte",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "请求"
   },
   {
    "id": "a156",
@@ -1296,7 +1450,8 @@
    "lemma": "blass",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "（脸色）苍白的"
   },
   {
    "id": "v157",
@@ -1304,7 +1459,8 @@
    "lemma": "blicken",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "看，望"
   },
   {
    "id": "n158",
@@ -1312,7 +1468,8 @@
    "lemma": "der Blick",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "目光；视野；观点"
   },
   {
    "id": "a159",
@@ -1320,7 +1477,8 @@
    "lemma": "böse",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "生气的；坏的"
   },
   {
    "id": "a160",
@@ -1328,7 +1486,8 @@
    "lemma": "charakteristisch",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "典型的，特有的"
   },
   {
    "id": "v161",
@@ -1337,7 +1496,8 @@
    "preps": [
     "für+A"
    ],
-   "family": "dank"
+   "family": "dank",
+   "zh": "感谢"
   },
   {
    "id": "a162",
@@ -1346,7 +1506,8 @@
    "preps": [
     "für+A"
    ],
-   "family": "dank"
+   "family": "dank",
+   "zh": "感激的"
   },
   {
    "id": "v163",
@@ -1354,7 +1515,8 @@
    "lemma": "denken",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "想，思考"
   },
   {
    "id": "n164",
@@ -1362,7 +1524,8 @@
    "lemma": "der Gedanke",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "想法，思想"
   },
   {
    "id": "a165",
@@ -1370,7 +1533,8 @@
    "lemma": "gleichbedeutend",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "同义的，等同的"
   },
   {
    "id": "v166",
@@ -1379,7 +1543,8 @@
    "preps": [
     "gegen+A",
     "für+A"
-   ]
+   ],
+   "zh": "示威；展示"
   },
   {
    "id": "n167",
@@ -1388,7 +1553,8 @@
    "preps": [
     "gegen+A",
     "für+A"
-   ]
+   ],
+   "zh": "示威；演示"
   },
   {
    "id": "v168",
@@ -1397,7 +1563,8 @@
    "preps": [
     "über+A",
     "mit+D"
-   ]
+   ],
+   "zh": "讨论"
   },
   {
    "id": "n169",
@@ -1406,7 +1573,8 @@
    "preps": [
     "über+A",
     "mit+D"
-   ]
+   ],
+   "zh": "讨论"
   },
   {
    "id": "n170",
@@ -1415,7 +1583,8 @@
    "preps": [
     "über+A",
     "mit+D"
-   ]
+   ],
+   "zh": "论述，话语"
   },
   {
    "id": "v171",
@@ -1423,7 +1592,8 @@
    "lemma": "sich drücken",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "逃避"
   },
   {
    "id": "n172",
@@ -1431,7 +1601,8 @@
    "lemma": "die Eifersucht",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "嫉妒"
   },
   {
    "id": "a173",
@@ -1439,7 +1610,8 @@
    "lemma": "eifersüchtig",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "嫉妒的"
   },
   {
    "id": "v174",
@@ -1448,7 +1620,8 @@
    "preps": [
     "für+A",
     "zu+D"
-   ]
+   ],
+   "zh": "适合"
   },
   {
    "id": "n175",
@@ -1457,7 +1630,8 @@
    "preps": [
     "für+A",
     "zu+D"
-   ]
+   ],
+   "zh": "适合性，资质"
   },
   {
    "id": "a176",
@@ -1466,7 +1640,8 @@
    "preps": [
     "für+A",
     "zu+D"
-   ]
+   ],
+   "zh": "适合的"
   },
   {
    "id": "v177",
@@ -1474,7 +1649,8 @@
    "lemma": "(sich) einarbeiten",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "熟悉工作，上手"
   },
   {
    "id": "n178",
@@ -1482,7 +1658,8 @@
    "lemma": "die Einarbeitung",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "岗位培训，上手阶段"
   },
   {
    "id": "a179",
@@ -1490,7 +1667,8 @@
    "lemma": "eingearbeitet",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "已熟悉工作的"
   },
   {
    "id": "n180",
@@ -1498,7 +1676,8 @@
    "lemma": "der Einblick",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "深入了解"
   },
   {
    "id": "v181",
@@ -1506,7 +1685,8 @@
    "lemma": "einführen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "引入，介绍"
   },
   {
    "id": "n182",
@@ -1514,7 +1694,8 @@
    "lemma": "die Einführung",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "引进；导论"
   },
   {
    "id": "v183",
@@ -1522,7 +1703,8 @@
    "lemma": "eingreifen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "介入，干预"
   },
   {
    "id": "n184",
@@ -1530,7 +1712,8 @@
    "lemma": "der Eingriff",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "干预；手术"
   },
   {
    "id": "v185",
@@ -1538,7 +1721,8 @@
    "lemma": "einhergehen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "伴随"
   },
   {
    "id": "v186",
@@ -1546,7 +1730,8 @@
    "lemma": "einfließen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "融入，流入"
   },
   {
    "id": "n187",
@@ -1554,7 +1739,8 @@
    "lemma": "der Einfluss",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "影响"
   },
   {
    "id": "v188",
@@ -1562,7 +1748,8 @@
    "lemma": "einladen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "邀请"
   },
   {
    "id": "n189",
@@ -1570,7 +1757,8 @@
    "lemma": "die Einladung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "邀请"
   },
   {
    "id": "v190",
@@ -1578,7 +1766,8 @@
    "lemma": "einsteigen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "上车；加入"
   },
   {
    "id": "n191",
@@ -1586,7 +1775,8 @@
    "lemma": "der Einstieg",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "入门；进入"
   },
   {
    "id": "v192",
@@ -1595,7 +1785,8 @@
    "preps": [
     "auf+A"
    ],
-   "family": "einstellung"
+   "family": "einstellung",
+   "zh": "使适应；雇用；调整"
   },
   {
    "id": "n193",
@@ -1605,7 +1796,8 @@
     "auf+A",
     "zu+D"
    ],
-   "family": "einstellung"
+   "family": "einstellung",
+   "zh": "态度；录用；调整"
   },
   {
    "id": "v194",
@@ -1614,7 +1806,8 @@
    "preps": [
     "in+A",
     "für+A"
-   ]
+   ],
+   "zh": "登记，填写"
   },
   {
    "id": "n195",
@@ -1623,7 +1816,8 @@
    "preps": [
     "in+A",
     "für+A"
-   ]
+   ],
+   "zh": "登记；条目"
   },
   {
    "id": "n196",
@@ -1631,7 +1825,8 @@
    "lemma": "das Einverständnis",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "同意，认可"
   },
   {
    "id": "a197",
@@ -1639,7 +1834,8 @@
    "lemma": "einverstanden",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "同意的"
   },
   {
    "id": "v198",
@@ -1647,7 +1843,8 @@
    "lemma": "einwirken",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "对……起作用"
   },
   {
    "id": "n199",
@@ -1655,7 +1852,8 @@
    "lemma": "die Einwirkung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "作用，影响"
   },
   {
    "id": "v200",
@@ -1663,7 +1861,8 @@
    "lemma": "einziehen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "搬进；征收"
   },
   {
    "id": "n201",
@@ -1671,7 +1870,8 @@
    "lemma": "der Einzug",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "搬入；入驻"
   },
   {
    "id": "a202",
@@ -1679,7 +1879,8 @@
    "lemma": "eingezogen",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "已搬入的"
   },
   {
    "id": "v203",
@@ -1687,7 +1888,8 @@
    "lemma": "sich empören",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "愤慨"
   },
   {
    "id": "n204",
@@ -1695,7 +1897,8 @@
    "lemma": "die Empörung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "愤慨"
   },
   {
    "id": "a205",
@@ -1703,7 +1906,8 @@
    "lemma": "empört",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "愤慨的"
   },
   {
    "id": "v206",
@@ -1711,7 +1915,8 @@
    "lemma": "sich engagieren",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "投身于，积极参与"
   },
   {
    "id": "n207",
@@ -1719,7 +1924,8 @@
    "lemma": "das Engagement",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "投入，参与"
   },
   {
    "id": "a208",
@@ -1727,7 +1933,8 @@
    "lemma": "engagiert",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "积极投入的"
   },
   {
    "id": "v209",
@@ -1735,7 +1942,8 @@
    "lemma": "entbinden",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "免除；接生"
   },
   {
    "id": "n210",
@@ -1743,7 +1951,8 @@
    "lemma": "die Entbindung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "免除；分娩"
   },
   {
    "id": "v211",
@@ -1751,7 +1960,8 @@
    "lemma": "(sich) entfernen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "离开；移除"
   },
   {
    "id": "n212",
@@ -1759,7 +1969,8 @@
    "lemma": "die Entfernung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "距离；移除"
   },
   {
    "id": "a213",
@@ -1767,7 +1978,8 @@
    "lemma": "entfernt",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "远离的"
   },
   {
    "id": "v214",
@@ -1776,7 +1988,8 @@
    "preps": [
     "über+A"
    ],
-   "family": "entscheiden"
+   "family": "entscheiden",
+   "zh": "决定，裁决"
   },
   {
    "id": "n215",
@@ -1788,7 +2001,8 @@
     "gegen+A",
     "zwischen+D"
    ],
-   "family": "entscheiden"
+   "family": "entscheiden",
+   "zh": "决定"
   },
   {
    "id": "v216",
@@ -1799,7 +2013,8 @@
     "gegen+A",
     "zwischen+D"
    ],
-   "family": "entscheiden"
+   "family": "entscheiden",
+   "zh": "做出决定"
   },
   {
    "id": "a217",
@@ -1810,7 +2025,8 @@
     "gegen+A",
     "zwischen+D"
    ],
-   "family": "entscheiden"
+   "family": "entscheiden",
+   "zh": "决定性的"
   },
   {
    "id": "v218",
@@ -1818,7 +2034,8 @@
    "lemma": "sich entschließen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "下决心"
   },
   {
    "id": "n219",
@@ -1826,7 +2043,8 @@
    "lemma": "der Entschluss",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "决心，决定"
   },
   {
    "id": "n220",
@@ -1834,7 +2052,8 @@
    "lemma": "die Entschlossenheit",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "决心，果断"
   },
   {
    "id": "a221",
@@ -1842,7 +2061,8 @@
    "lemma": "entschlossen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "坚决的"
   },
   {
    "id": "v222",
@@ -1851,7 +2071,8 @@
    "preps": [
     "für+A",
     "bei+D"
-   ]
+   ],
+   "zh": "道歉"
   },
   {
    "id": "n223",
@@ -1860,7 +2081,8 @@
    "preps": [
     "für+A",
     "bei+D"
-   ]
+   ],
+   "zh": "道歉"
   },
   {
    "id": "n224",
@@ -1868,7 +2090,8 @@
    "lemma": "das Entsetzen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊骇"
   },
   {
    "id": "a225",
@@ -1876,7 +2099,8 @@
    "lemma": "entsetzt",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊骇的"
   },
   {
    "id": "v226",
@@ -1885,7 +2109,8 @@
    "preps": [
     "aus+D",
     "durch+A"
-   ]
+   ],
+   "zh": "产生，形成"
   },
   {
    "id": "n227",
@@ -1894,7 +2119,8 @@
    "preps": [
     "aus+D",
     "durch+A"
-   ]
+   ],
+   "zh": "产生，形成"
   },
   {
    "id": "a228",
@@ -1903,7 +2129,8 @@
    "preps": [
     "aus+D",
     "durch+A"
-   ]
+   ],
+   "zh": "产生的，形成的"
   },
   {
    "id": "a229",
@@ -1911,7 +2138,8 @@
    "lemma": "enttäuscht",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "失望的"
   },
   {
    "id": "n230",
@@ -1919,7 +2147,8 @@
    "lemma": "die Enttäuschung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "失望"
   },
   {
    "id": "v231",
@@ -1927,7 +2156,8 @@
    "lemma": "sich entwickeln",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "发展成"
   },
   {
    "id": "n232",
@@ -1935,7 +2165,8 @@
    "lemma": "die Entwicklung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "发展"
   },
   {
    "id": "n233",
@@ -1947,7 +2178,8 @@
     "von+D",
     "über+A"
    ],
-   "family": "erfahren"
+   "family": "erfahren",
+   "zh": "经验，经历"
   },
   {
    "id": "a234",
@@ -1957,7 +2189,8 @@
     "in+A",
     "mit+D"
    ],
-   "family": "erfahren"
+   "family": "erfahren",
+   "zh": "经验丰富的"
   },
   {
    "id": "v235",
@@ -1967,7 +2200,8 @@
     "von+D",
     "über+A"
    ],
-   "family": "erfahren"
+   "family": "erfahren",
+   "zh": "得知，了解到"
   },
   {
    "id": "n236",
@@ -1976,7 +2210,8 @@
    "preps": [
     "in+D",
     "bei+D"
-   ]
+   ],
+   "zh": "成功"
   },
   {
    "id": "a237",
@@ -1985,7 +2220,8 @@
    "preps": [
     "in+D",
     "bei+D"
-   ]
+   ],
+   "zh": "成功的"
   },
   {
    "id": "v238",
@@ -1993,7 +2229,8 @@
    "lemma": "ergänzen",
    "preps": [
     "durch+A"
-   ]
+   ],
+   "zh": "补充"
   },
   {
    "id": "n239",
@@ -2001,7 +2238,8 @@
    "lemma": "die Ergänzung",
    "preps": [
     "durch+A"
-   ]
+   ],
+   "zh": "补充"
   },
   {
    "id": "a240",
@@ -2009,7 +2247,8 @@
    "lemma": "ergänzt",
    "preps": [
     "durch+A"
-   ]
+   ],
+   "zh": "补充过的"
   },
   {
    "id": "v241",
@@ -2017,7 +2256,8 @@
    "lemma": "sich ergeben",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "产生；得出结果"
   },
   {
    "id": "n242",
@@ -2025,7 +2265,8 @@
    "lemma": "das Ergebnis",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "结果"
   },
   {
    "id": "v243",
@@ -2033,7 +2274,8 @@
    "lemma": "sich erhoffen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "期望"
   },
   {
    "id": "a244",
@@ -2041,7 +2283,8 @@
    "lemma": "erhofft",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "所期望的"
   },
   {
    "id": "v245",
@@ -2049,7 +2292,8 @@
    "lemma": "sich erholen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "恢复，休养"
   },
   {
    "id": "n246",
@@ -2057,7 +2301,8 @@
    "lemma": "die Erholung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "恢复，休养"
   },
   {
    "id": "a247",
@@ -2065,7 +2310,8 @@
    "lemma": "erholt",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "休息好的"
   },
   {
    "id": "v248",
@@ -2073,7 +2319,8 @@
    "lemma": "(sich) erinnern",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "回忆，想起"
   },
   {
    "id": "n249",
@@ -2081,7 +2328,8 @@
    "lemma": "die Erinnerung",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "回忆"
   },
   {
    "id": "n250",
@@ -2089,7 +2337,8 @@
    "lemma": "die Erklärung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "解释"
   },
   {
    "id": "v251",
@@ -2100,7 +2349,8 @@
     "nach+D",
     "über+A"
    ],
-   "note": "The table gives “über + D”; “über + A” is customary."
+   "note": "The table gives “über + D”; “über + A” is customary.",
+   "zh": "询问，打听"
   },
   {
    "id": "n252",
@@ -2110,7 +2360,8 @@
     "bei+D",
     "nach+D",
     "über+A"
-   ]
+   ],
+   "zh": "询问"
   },
   {
    "id": "v253",
@@ -2118,7 +2369,8 @@
    "lemma": "ermuntern",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "鼓励"
   },
   {
    "id": "n254",
@@ -2126,7 +2378,8 @@
    "lemma": "die Ermunterung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "鼓励"
   },
   {
    "id": "v255",
@@ -2134,7 +2387,8 @@
    "lemma": "erschrecken",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "吓一跳，惊吓"
   },
   {
    "id": "n256",
@@ -2142,7 +2396,8 @@
    "lemma": "der Schreck",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "惊吓"
   },
   {
    "id": "a257",
@@ -2150,7 +2405,8 @@
    "lemma": "erschrocken",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "受惊的"
   },
   {
    "id": "n258",
@@ -2158,7 +2414,8 @@
    "lemma": "das Erstaunen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊讶"
   },
   {
    "id": "a259",
@@ -2166,7 +2423,8 @@
    "lemma": "erstaunt",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊讶的"
   },
   {
    "id": "n260",
@@ -2175,7 +2433,8 @@
    "preps": [
     "an+A",
     "bei+D"
-   ]
+   ],
+   "zh": "期待，期望"
   },
   {
    "id": "v261",
@@ -2183,7 +2442,8 @@
    "lemma": "erziehen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "教育，培养"
   },
   {
    "id": "n262",
@@ -2191,7 +2451,8 @@
    "lemma": "die Erziehung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "教育"
   },
   {
    "id": "a263",
@@ -2199,7 +2460,8 @@
    "lemma": "erzogen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "受过教育的，有教养的"
   },
   {
    "id": "v264",
@@ -2207,7 +2469,8 @@
    "lemma": "erzählen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "讲述"
   },
   {
    "id": "n265",
@@ -2215,7 +2478,8 @@
    "lemma": "die Erzählung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "叙述；故事"
   },
   {
    "id": "n266",
@@ -2223,7 +2487,8 @@
    "lemma": "die Fähigkeit",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "能力"
   },
   {
    "id": "a267",
@@ -2231,7 +2496,8 @@
    "lemma": "fähig",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "有能力的"
   },
   {
    "id": "v268",
@@ -2239,7 +2505,8 @@
    "lemma": "festschreiben",
    "preps": [
     "in+D"
-   ]
+   ],
+   "zh": "固定下来，写入"
   },
   {
    "id": "a269",
@@ -2247,7 +2514,8 @@
    "lemma": "festgeschrieben",
    "preps": [
     "in+D"
-   ]
+   ],
+   "zh": "已写明的，已固定的"
   },
   {
    "id": "v270",
@@ -2255,7 +2523,8 @@
    "lemma": "fliehen",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "逃离"
   },
   {
    "id": "n271",
@@ -2263,7 +2532,8 @@
    "lemma": "die Flucht",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "逃亡"
   },
   {
    "id": "v272",
@@ -2271,7 +2541,8 @@
    "lemma": "folgen",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "由……得出；跟随"
   },
   {
    "id": "n273",
@@ -2279,7 +2550,8 @@
    "lemma": "die Folge",
    "preps": [
     "aus+D"
-   ]
+   ],
+   "zh": "后果，结果"
   },
   {
    "id": "v274",
@@ -2287,7 +2559,8 @@
    "lemma": "forschen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "研究"
   },
   {
    "id": "n275",
@@ -2295,7 +2568,8 @@
    "lemma": "die Forschung",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "研究"
   },
   {
    "id": "v276",
@@ -2303,7 +2577,8 @@
    "lemma": "fragen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "询问"
   },
   {
    "id": "n277",
@@ -2311,7 +2586,8 @@
    "lemma": "die Frage",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "问题"
   },
   {
    "id": "v278",
@@ -2322,7 +2598,8 @@
     "über+A",
     "an+D"
    ],
-   "family": "freuen"
+   "family": "freuen",
+   "zh": "高兴；期待"
   },
   {
    "id": "n279",
@@ -2333,7 +2610,8 @@
     "über+A",
     "an+D"
    ],
-   "family": "freuen"
+   "family": "freuen",
+   "zh": "喜悦"
   },
   {
    "id": "a280",
@@ -2342,7 +2620,8 @@
    "preps": [
     "über+A"
    ],
-   "family": "freuen"
+   "family": "freuen",
+   "zh": "高兴的"
   },
   {
    "id": "a281",
@@ -2350,7 +2629,8 @@
    "lemma": "freundlich",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "友好的"
   },
   {
    "id": "n282",
@@ -2358,7 +2638,8 @@
    "lemma": "die Freundschaft",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "友谊"
   },
   {
    "id": "a283",
@@ -2366,7 +2647,8 @@
    "lemma": "froh",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "高兴的"
   },
   {
    "id": "v284",
@@ -2374,7 +2656,8 @@
    "lemma": "sich fürchten",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "害怕"
   },
   {
    "id": "n285",
@@ -2382,7 +2665,8 @@
    "lemma": "die Furcht",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "恐惧"
   },
   {
    "id": "n286",
@@ -2390,7 +2674,8 @@
    "lemma": "die Gefahr",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "危险"
   },
   {
    "id": "a287",
@@ -2398,7 +2683,8 @@
    "lemma": "gefährlich",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "危险的"
   },
   {
    "id": "v288",
@@ -2406,7 +2692,8 @@
    "lemma": "gefallen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "喜欢（在……方面）"
   },
   {
    "id": "n289",
@@ -2414,7 +2701,8 @@
    "lemma": "der Gefallen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "乐趣，好感"
   },
   {
    "id": "v290",
@@ -2422,7 +2710,8 @@
    "lemma": "gelten",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "适用于；被认为"
   },
   {
    "id": "n291",
@@ -2430,7 +2719,8 @@
    "lemma": "die Gültigkeit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "有效性"
   },
   {
    "id": "a292",
@@ -2438,7 +2728,8 @@
    "lemma": "gültig",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "有效的"
   },
   {
    "id": "a293",
@@ -2446,7 +2737,8 @@
    "lemma": "gerührt",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "感动的"
   },
   {
    "id": "a294",
@@ -2454,7 +2746,8 @@
    "lemma": "gespannt",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "期待的，好奇的"
   },
   {
    "id": "v295",
@@ -2462,7 +2755,8 @@
    "lemma": "gewinnen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "获得，增加"
   },
   {
    "id": "n296",
@@ -2470,7 +2764,8 @@
    "lemma": "der Gewinn",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "收获，利润"
   },
   {
    "id": "v297",
@@ -2478,7 +2773,8 @@
    "lemma": "sich gewöhnen",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "习惯"
   },
   {
    "id": "n298",
@@ -2486,7 +2782,8 @@
    "lemma": "die Gewöhnung",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "习惯，适应"
   },
   {
    "id": "a299",
@@ -2494,7 +2791,8 @@
    "lemma": "gewöhnt",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "习惯了的"
   },
   {
    "id": "v300",
@@ -2502,7 +2800,8 @@
    "lemma": "glauben",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "相信"
   },
   {
    "id": "n301",
@@ -2510,7 +2809,8 @@
    "lemma": "der Glaube",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "信仰，信念"
   },
   {
    "id": "n302",
@@ -2518,7 +2818,8 @@
    "lemma": "die Gleichgültigkeit",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "漠不关心"
   },
   {
    "id": "a303",
@@ -2526,7 +2827,8 @@
    "lemma": "gleichgültig",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "漠不关心的"
   },
   {
    "id": "a304",
@@ -2534,7 +2836,8 @@
    "lemma": "glücklich",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "开心的，幸福的"
   },
   {
    "id": "v305",
@@ -2542,7 +2845,8 @@
    "lemma": "gratulieren",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "祝贺"
   },
   {
    "id": "n306",
@@ -2550,7 +2854,8 @@
    "lemma": "die Gratulation",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "祝贺"
   },
   {
    "id": "v307",
@@ -2559,7 +2864,8 @@
    "preps": [
     "nach+D",
     "zu+D"
-   ]
+   ],
+   "zh": "伸手去拿"
   },
   {
    "id": "n308",
@@ -2568,7 +2874,8 @@
    "preps": [
     "nach+D",
     "zu+D"
-   ]
+   ],
+   "zh": "抓，伸手"
   },
   {
    "id": "a309",
@@ -2578,7 +2885,8 @@
     "in+D",
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "擅长的；对……有益的"
   },
   {
    "id": "n310",
@@ -2586,7 +2894,8 @@
    "lemma": "die Haltung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "态度，立场"
   },
   {
    "id": "v311",
@@ -2595,7 +2904,8 @@
    "preps": [
     "von+D",
     "mit+D"
-   ]
+   ],
+   "zh": "论述（von）；做买卖（mit）"
   },
   {
    "id": "n312",
@@ -2603,7 +2913,8 @@
    "lemma": "der Handel",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "贸易"
   },
   {
    "id": "v313",
@@ -2611,7 +2922,8 @@
    "lemma": "sich handeln",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "涉及，是关于"
   },
   {
    "id": "v314",
@@ -2619,7 +2931,8 @@
    "lemma": "helfen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "帮助"
   },
   {
    "id": "n315",
@@ -2627,7 +2940,8 @@
    "lemma": "die Hilfe",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "帮助"
   },
   {
    "id": "a316",
@@ -2635,7 +2949,8 @@
    "lemma": "behilflich",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "乐于帮忙的"
   },
   {
    "id": "n317",
@@ -2643,7 +2958,8 @@
    "lemma": "die Herausforderung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "挑战"
   },
   {
    "id": "a318",
@@ -2651,7 +2967,8 @@
    "lemma": "herausfordernd",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "具有挑战性的"
   },
   {
    "id": "v319",
@@ -2659,7 +2976,8 @@
    "lemma": "hinausgehen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "超出"
   },
   {
    "id": "a320",
@@ -2667,7 +2985,8 @@
    "lemma": "hinausgehend",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "超出……的"
   },
   {
    "id": "v321",
@@ -2675,7 +2994,8 @@
    "lemma": "hinweisen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "指出，提示"
   },
   {
    "id": "n322",
@@ -2683,7 +3003,8 @@
    "lemma": "der Hinweis",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "提示，线索"
   },
   {
    "id": "v323",
@@ -2691,7 +3012,8 @@
    "lemma": "sich hinwegsetzen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "无视，置之不理"
   },
   {
    "id": "v324",
@@ -2699,7 +3021,8 @@
    "lemma": "hoffen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "希望"
   },
   {
    "id": "n325",
@@ -2707,7 +3030,8 @@
    "lemma": "die Hoffnung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "希望"
   },
   {
    "id": "v326",
@@ -2715,7 +3039,8 @@
    "lemma": "sich identifizieren",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "认同"
   },
   {
    "id": "n327",
@@ -2723,7 +3048,8 @@
    "lemma": "die Identifikation",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "认同"
   },
   {
    "id": "a328",
@@ -2731,7 +3057,8 @@
    "lemma": "identifiziert",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "被认同的，被识别的"
   },
   {
    "id": "v329",
@@ -2740,7 +3067,8 @@
    "preps": [
     "über+A",
     "bei+D"
-   ]
+   ],
+   "zh": "了解信息"
   },
   {
    "id": "n330",
@@ -2749,7 +3077,8 @@
    "preps": [
     "über+A",
     "bei+D"
-   ]
+   ],
+   "zh": "信息"
   },
   {
    "id": "a331",
@@ -2758,7 +3087,8 @@
    "preps": [
     "über+A",
     "bei+D"
-   ]
+   ],
+   "zh": "知情的"
   },
   {
    "id": "v332",
@@ -2767,7 +3097,8 @@
    "preps": [
     "zu+D"
    ],
-   "note": "The table writes “inspizieren” (probably a typo)."
+   "note": "The table writes “inspizieren” (probably a typo).",
+   "zh": "激励，启发"
   },
   {
    "id": "n333",
@@ -2775,7 +3106,8 @@
    "lemma": "die Inspiration",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "灵感"
   },
   {
    "id": "v334",
@@ -2783,7 +3115,8 @@
    "lemma": "sich integrieren",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "融入"
   },
   {
    "id": "n335",
@@ -2791,7 +3124,8 @@
    "lemma": "die Integration",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "融入，整合"
   },
   {
    "id": "a336",
@@ -2799,7 +3133,8 @@
    "lemma": "integriert",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "融入的，整合的"
   },
   {
    "id": "v337",
@@ -2808,7 +3143,8 @@
    "preps": [
     "für+A"
    ],
-   "family": "interessieren"
+   "family": "interessieren",
+   "zh": "对……感兴趣"
   },
   {
    "id": "n338",
@@ -2818,7 +3154,8 @@
     "für+A",
     "an+D"
    ],
-   "family": "interessieren"
+   "family": "interessieren",
+   "zh": "兴趣"
   },
   {
    "id": "a339",
@@ -2827,7 +3164,8 @@
    "preps": [
     "an+D"
    ],
-   "family": "interessieren"
+   "family": "interessieren",
+   "zh": "感兴趣的"
   },
   {
    "id": "v340",
@@ -2835,7 +3173,8 @@
    "lemma": "investieren",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "投资"
   },
   {
    "id": "n341",
@@ -2843,7 +3182,8 @@
    "lemma": "die Investition",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "投资"
   },
   {
    "id": "n342",
@@ -2852,7 +3192,8 @@
    "preps": [
     "von+D",
     "über+A"
-   ]
+   ],
+   "zh": "困惑，烦躁"
   },
   {
    "id": "a343",
@@ -2861,7 +3202,8 @@
    "preps": [
     "von+D",
     "über+A"
-   ]
+   ],
+   "zh": "困惑的，烦躁的"
   },
   {
    "id": "v344",
@@ -2872,7 +3214,8 @@
     "gegen+A",
     "mit+D",
     "um+A"
-   ]
+   ],
+   "zh": "斗争，奋斗"
   },
   {
    "id": "n345",
@@ -2883,7 +3226,8 @@
     "gegen+A",
     "mit+D",
     "um+A"
-   ]
+   ],
+   "zh": "斗争"
   },
   {
    "id": "v346",
@@ -2891,7 +3235,8 @@
    "lemma": "klagen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "抱怨；起诉"
   },
   {
    "id": "v347",
@@ -2899,7 +3244,8 @@
    "lemma": "klingen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "听起来像"
   },
   {
    "id": "n348",
@@ -2907,7 +3253,8 @@
    "lemma": "der Klang",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "音色，声音"
   },
   {
    "id": "v349",
@@ -2916,7 +3263,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "交流，沟通"
   },
   {
    "id": "n350",
@@ -2925,7 +3273,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "沟通"
   },
   {
    "id": "v351",
@@ -2934,7 +3283,8 @@
    "preps": [
     "mit+D"
    ],
-   "note": "The table writes “sich konfrontierten” (typo)."
+   "note": "The table writes “sich konfrontierten” (typo).",
+   "zh": "使面对"
   },
   {
    "id": "n352",
@@ -2942,7 +3292,8 @@
    "lemma": "die Konfrontation",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "对抗，面对"
   },
   {
    "id": "a353",
@@ -2950,7 +3301,8 @@
    "lemma": "konfrontiert",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "面对……的"
   },
   {
    "id": "v354",
@@ -2958,7 +3310,8 @@
    "lemma": "sich konzentrieren",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "集中注意力"
   },
   {
    "id": "n355",
@@ -2966,7 +3319,8 @@
    "lemma": "die Konzentration",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "专注"
   },
   {
    "id": "a356",
@@ -2974,7 +3328,8 @@
    "lemma": "konzentriert",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "专注的"
   },
   {
    "id": "n357",
@@ -2982,7 +3337,8 @@
    "lemma": "die Kritik",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "批评"
   },
   {
    "id": "a358",
@@ -2990,7 +3346,8 @@
    "lemma": "kritisch",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "批判的，持怀疑态度的"
   },
   {
    "id": "n359",
@@ -2998,7 +3355,8 @@
    "lemma": "die Liebe",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "爱"
   },
   {
    "id": "a360",
@@ -3006,7 +3364,8 @@
    "lemma": "lieb",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "亲爱的，友善的"
   },
   {
    "id": "v361",
@@ -3014,7 +3373,8 @@
    "lemma": "mangeln",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "缺乏"
   },
   {
    "id": "n362",
@@ -3022,7 +3382,8 @@
    "lemma": "der Mangel",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "缺乏"
   },
   {
    "id": "v363",
@@ -3030,7 +3391,8 @@
    "lemma": "sich melden",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "报到，联系"
   },
   {
    "id": "a364",
@@ -3038,7 +3400,8 @@
    "lemma": "gemeldet",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "已登记的，已报告的"
   },
   {
    "id": "v365",
@@ -3047,7 +3410,8 @@
    "preps": [
     "an+D"
    ],
-   "family": "messen"
+   "family": "messen",
+   "zh": "衡量，以……为标准"
   },
   {
    "id": "a366",
@@ -3057,7 +3421,8 @@
     "an+D",
     "mit+D"
    ],
-   "family": "messen"
+   "family": "messen",
+   "zh": "衡量过的，相比之下的"
   },
   {
    "id": "v367",
@@ -3066,7 +3431,8 @@
    "preps": [
     "mit+D"
    ],
-   "family": "messen"
+   "family": "messen",
+   "zh": "与……较量"
   },
   {
    "id": "n368",
@@ -3074,7 +3440,8 @@
    "lemma": "das Misstrauen",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "不信任"
   },
   {
    "id": "a369",
@@ -3082,7 +3449,8 @@
    "lemma": "misstrauisch",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "不信任的"
   },
   {
    "id": "v370",
@@ -3091,7 +3459,8 @@
    "preps": [
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "激励"
   },
   {
    "id": "n371",
@@ -3100,7 +3469,8 @@
    "preps": [
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "动力"
   },
   {
    "id": "a372",
@@ -3109,7 +3479,8 @@
    "preps": [
     "zu+D",
     "für+A"
-   ]
+   ],
+   "zh": "有动力的"
   },
   {
    "id": "v373",
@@ -3117,7 +3488,8 @@
    "lemma": "nachfragen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "询问，追问"
   },
   {
    "id": "n374",
@@ -3125,7 +3497,8 @@
    "lemma": "die Nachfrage",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "询问；需求"
   },
   {
    "id": "a375",
@@ -3133,7 +3506,8 @@
    "lemma": "nachgefragt",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "有需求的，被询问的"
   },
   {
    "id": "n376",
@@ -3141,7 +3515,8 @@
    "lemma": "der Neid",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "嫉妒，羡慕"
   },
   {
    "id": "a377",
@@ -3149,7 +3524,8 @@
    "lemma": "neidisch",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "嫉妒的"
   },
   {
    "id": "v378",
@@ -3157,7 +3533,8 @@
    "lemma": "neigen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "倾向于"
   },
   {
    "id": "n379",
@@ -3165,7 +3542,8 @@
    "lemma": "die Neigung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "倾向，爱好"
   },
   {
    "id": "a380",
@@ -3173,7 +3551,8 @@
    "lemma": "nett",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "友善的"
   },
   {
    "id": "n381",
@@ -3181,7 +3560,8 @@
    "lemma": "die Neugier",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "好奇心"
   },
   {
    "id": "n382",
@@ -3189,7 +3569,8 @@
    "lemma": "die Neugierde",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "好奇心"
   },
   {
    "id": "a383",
@@ -3197,7 +3578,8 @@
    "lemma": "neugierig",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "好奇的"
   },
   {
    "id": "n384",
@@ -3205,7 +3587,8 @@
    "lemma": "die Notwendigkeit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "必要性"
   },
   {
    "id": "a385",
@@ -3213,7 +3596,8 @@
    "lemma": "notwendig",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "必要的"
   },
   {
    "id": "v386",
@@ -3221,7 +3605,8 @@
    "lemma": "nützen",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "有用，有益于"
   },
   {
    "id": "n387",
@@ -3229,7 +3614,8 @@
    "lemma": "der Nutzen",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "益处，用处"
   },
   {
    "id": "a388",
@@ -3237,7 +3623,8 @@
    "lemma": "nützlich",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "有用的"
   },
   {
    "id": "v389",
@@ -3245,7 +3632,8 @@
    "lemma": "meinen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "认为，表示"
   },
   {
    "id": "n390",
@@ -3253,7 +3641,8 @@
    "lemma": "die Meinung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "意见，看法"
   },
   {
    "id": "v391",
@@ -3262,7 +3651,8 @@
    "preps": [
     "für+A",
     "gegenüber+D"
-   ]
+   ],
+   "zh": "敞开，对……开放"
   },
   {
    "id": "n392",
@@ -3271,7 +3661,8 @@
    "preps": [
     "für+A",
     "gegenüber+D"
-   ]
+   ],
+   "zh": "开放性，坦率"
   },
   {
    "id": "a393",
@@ -3280,7 +3671,8 @@
    "preps": [
     "für+A",
     "gegenüber+D"
-   ]
+   ],
+   "zh": "开放的，坦率的"
   },
   {
    "id": "v394",
@@ -3288,7 +3680,8 @@
    "lemma": "sich orientieren",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "以……为导向"
   },
   {
    "id": "n395",
@@ -3296,7 +3689,8 @@
    "lemma": "die Orientierung",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "方向；定位"
   },
   {
    "id": "v396",
@@ -3304,7 +3698,8 @@
    "lemma": "passen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "适合，相配"
   },
   {
    "id": "a397",
@@ -3312,7 +3707,8 @@
    "lemma": "passend",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "合适的"
   },
   {
    "id": "v398",
@@ -3320,7 +3716,8 @@
    "lemma": "plädieren",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "主张，为……辩护"
   },
   {
    "id": "n399",
@@ -3328,7 +3725,8 @@
    "lemma": "das Plädoyer",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "辩护词；呼吁"
   },
   {
    "id": "v400",
@@ -3336,7 +3734,8 @@
    "lemma": "profitieren",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "从……获益"
   },
   {
    "id": "v401",
@@ -3344,7 +3743,8 @@
    "lemma": "protestieren",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "抗议"
   },
   {
    "id": "n402",
@@ -3352,7 +3752,8 @@
    "lemma": "der Protest",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "抗议"
   },
   {
    "id": "v403",
@@ -3360,7 +3761,8 @@
    "lemma": "punkten",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "凭……得分，占优势"
   },
   {
    "id": "v404",
@@ -3368,7 +3770,8 @@
    "lemma": "(he)rangehen",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "着手，走近"
   },
   {
    "id": "v405",
@@ -3376,7 +3779,8 @@
    "lemma": "raten",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "建议"
   },
   {
    "id": "n406",
@@ -3384,7 +3788,8 @@
    "lemma": "der Rat",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "建议"
   },
   {
    "id": "v407",
@@ -3393,7 +3798,8 @@
    "preps": [
     "auf+A",
     "bei+D"
-   ]
+   ],
+   "zh": "反应，回应"
   },
   {
    "id": "n408",
@@ -3402,7 +3808,8 @@
    "preps": [
     "auf+A",
     "bei+D"
-   ]
+   ],
+   "zh": "反应"
   },
   {
    "id": "n409",
@@ -3410,7 +3817,8 @@
    "lemma": "das Recht",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "权利"
   },
   {
    "id": "v410",
@@ -3420,7 +3828,8 @@
     "von+D",
     "über+A"
    ],
-   "family": "sprechen"
+   "family": "sprechen",
+   "zh": "说话，谈论"
   },
   {
    "id": "n411",
@@ -3430,7 +3839,8 @@
     "von+D",
     "über+A"
    ],
-   "family": "sprechen"
+   "family": "sprechen",
+   "zh": "讲话；谈论"
   },
   {
    "id": "n412",
@@ -3438,7 +3848,8 @@
    "lemma": "der Reichtum",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "财富，丰富"
   },
   {
    "id": "a413",
@@ -3446,7 +3857,8 @@
    "lemma": "reich",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "富有的，丰富的"
   },
   {
    "id": "v414",
@@ -3454,7 +3866,8 @@
    "lemma": "reizen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "吸引，刺激"
   },
   {
    "id": "n415",
@@ -3462,7 +3875,8 @@
    "lemma": "der Reiz",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "魅力；刺激"
   },
   {
    "id": "n416",
@@ -3470,7 +3884,8 @@
    "lemma": "der Respekt",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "尊重"
   },
   {
    "id": "v417",
@@ -3478,7 +3893,8 @@
    "lemma": "(sich) retten",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "拯救，逃脱"
   },
   {
    "id": "n418",
@@ -3486,7 +3902,8 @@
    "lemma": "die Rettung",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "拯救"
   },
   {
    "id": "v419",
@@ -3513,7 +3930,8 @@
    "preps": [
     "zu+D",
     "über+A"
-   ]
+   ],
+   "zh": "说，对……说"
   },
   {
    "id": "n422",
@@ -3548,7 +3966,8 @@
    "lemma": "die Scham",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "羞耻，惭愧"
   },
   {
    "id": "v426",
@@ -3583,7 +4002,8 @@
    "lemma": "der Geschmack",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "味道；品味"
   },
   {
    "id": "v430",
@@ -3600,7 +4020,8 @@
    "lemma": "das Schreiben",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "书信；写作"
   },
   {
    "id": "n432",
@@ -3653,7 +4074,8 @@
    "lemma": "die Sicherheit",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "安全"
   },
   {
    "id": "a438",
@@ -3661,7 +4083,8 @@
    "lemma": "sicher",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "安全的"
   },
   {
    "id": "v439",
@@ -3669,7 +4092,8 @@
    "lemma": "siegen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "获胜"
   },
   {
    "id": "n440",
@@ -3677,7 +4101,8 @@
    "lemma": "der Sieg",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "胜利"
   },
   {
    "id": "n441",
@@ -3685,7 +4110,8 @@
    "lemma": "die Skepsis",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "怀疑"
   },
   {
    "id": "a442",
@@ -3693,7 +4119,8 @@
    "lemma": "skeptisch",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "怀疑的"
   },
   {
    "id": "v443",
@@ -3701,7 +4128,8 @@
    "lemma": "sich sorgen",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "担心"
   },
   {
    "id": "n444",
@@ -3709,7 +4137,8 @@
    "lemma": "die Sorge",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "担心，忧虑"
   },
   {
    "id": "a445",
@@ -3717,7 +4146,8 @@
    "lemma": "besorgt",
    "preps": [
     "um+A"
-   ]
+   ],
+   "zh": "担心的"
   },
   {
    "id": "v446",
@@ -3725,7 +4155,8 @@
    "lemma": "sich spezialisieren",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "专攻，专业化"
   },
   {
    "id": "n447",
@@ -3733,7 +4164,8 @@
    "lemma": "die Spezialisierung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "专业化"
   },
   {
    "id": "a448",
@@ -3741,7 +4173,8 @@
    "lemma": "spezialisiert",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "专门从事……的"
   },
   {
    "id": "v449",
@@ -3752,7 +4185,8 @@
     "mit+D",
     "von+D"
    ],
-   "family": "sprechen"
+   "family": "sprechen",
+   "zh": "说话，谈论"
   },
   {
    "id": "n450",
@@ -3762,7 +4196,8 @@
     "über+A",
     "mit+D"
    ],
-   "family": "sprechen"
+   "family": "sprechen",
+   "zh": "谈话"
   },
   {
    "id": "v451",
@@ -3770,7 +4205,8 @@
    "lemma": "spielen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "玩，游戏"
   },
   {
    "id": "n452",
@@ -3778,7 +4214,8 @@
    "lemma": "das Spiel",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "游戏"
   },
   {
    "id": "v453",
@@ -3786,7 +4223,8 @@
    "lemma": "sterben",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "死于"
   },
   {
    "id": "v454",
@@ -3794,7 +4232,8 @@
    "lemma": "stimmen",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "投票支持"
   },
   {
    "id": "n455",
@@ -3802,7 +4241,8 @@
    "lemma": "die Stimme",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "票；声音"
   },
   {
    "id": "n456",
@@ -3810,7 +4250,8 @@
    "lemma": "der Stolz",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "自豪"
   },
   {
    "id": "a457",
@@ -3818,7 +4259,8 @@
    "lemma": "stolz",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "自豪的"
   },
   {
    "id": "v458",
@@ -3828,7 +4270,8 @@
     "über+A",
     "um+A",
     "mit+D"
-   ]
+   ],
+   "zh": "争吵"
   },
   {
    "id": "n459",
@@ -3838,7 +4281,8 @@
     "über+A",
     "um+A",
     "mit+D"
-   ]
+   ],
+   "zh": "争吵"
   },
   {
    "id": "v460",
@@ -3846,7 +4290,8 @@
    "lemma": "suchen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "寻找"
   },
   {
    "id": "n461",
@@ -3854,7 +4299,8 @@
    "lemma": "die Suche",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "寻找"
   },
   {
    "id": "n462",
@@ -3862,7 +4308,8 @@
    "lemma": "das Talent",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "天赋"
   },
   {
    "id": "a463",
@@ -3870,7 +4317,8 @@
    "lemma": "talentiert",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "有天赋的"
   },
   {
    "id": "v464",
@@ -3879,7 +4327,8 @@
    "preps": [
     "gegen+A",
     "mit+D"
-   ]
+   ],
+   "zh": "交换"
   },
   {
    "id": "n465",
@@ -3888,7 +4337,8 @@
    "preps": [
     "gegen+A",
     "mit+D"
-   ]
+   ],
+   "zh": "交换"
   },
   {
    "id": "v466",
@@ -3896,7 +4346,8 @@
    "lemma": "teilhaben",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参与，分享"
   },
   {
    "id": "n467",
@@ -3904,7 +4355,8 @@
    "lemma": "die Teilhabe",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参与，分享"
   },
   {
    "id": "v468",
@@ -3912,7 +4364,8 @@
    "lemma": "teilnehmen",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参加"
   },
   {
    "id": "n469",
@@ -3920,7 +4373,8 @@
    "lemma": "die Teilnahme",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "参加"
   },
   {
    "id": "v470",
@@ -3928,7 +4382,8 @@
    "lemma": "telefonieren",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "打电话"
   },
   {
    "id": "n471",
@@ -3936,7 +4391,8 @@
    "lemma": "das Telefonat",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "通话"
   },
   {
    "id": "v472",
@@ -3953,7 +4409,8 @@
    "lemma": "die Tendenz",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "趋势，倾向"
   },
   {
    "id": "v474",
@@ -3962,7 +4419,8 @@
    "preps": [
     "um+A"
    ],
-   "family": "trauer"
+   "family": "trauer",
+   "zh": "哀悼"
   },
   {
    "id": "n475",
@@ -3972,7 +4430,8 @@
     "um+A",
     "über+A"
    ],
-   "family": "trauer"
+   "family": "trauer",
+   "zh": "悲伤，哀悼"
   },
   {
    "id": "a476",
@@ -3981,7 +4440,8 @@
    "preps": [
     "über+A"
    ],
-   "family": "trauer"
+   "family": "trauer",
+   "zh": "悲伤的"
   },
   {
    "id": "v477",
@@ -3989,7 +4449,8 @@
    "lemma": "träumen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "梦见，梦想"
   },
   {
    "id": "n478",
@@ -3997,7 +4458,8 @@
    "lemma": "der Traum",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "梦，梦想"
   },
   {
    "id": "v479",
@@ -4005,7 +4467,8 @@
    "lemma": "sich treffen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "见面"
   },
   {
    "id": "n480",
@@ -4013,7 +4476,8 @@
    "lemma": "das Treffen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "会面"
   },
   {
    "id": "v481",
@@ -4021,7 +4485,8 @@
    "lemma": "(sich) trennen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "分开，分离"
   },
   {
    "id": "n482",
@@ -4029,7 +4494,8 @@
    "lemma": "die Trennung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "分离"
   },
   {
    "id": "a483",
@@ -4037,7 +4503,8 @@
    "lemma": "getrennt",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "分开的"
   },
   {
    "id": "a484",
@@ -4045,7 +4512,8 @@
    "lemma": "typisch",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "典型的"
   },
   {
    "id": "n485",
@@ -4053,7 +4521,8 @@
    "lemma": "der Überblick",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "概览"
   },
   {
    "id": "a486",
@@ -4063,7 +4532,8 @@
     "von+D",
     "über+A"
    ],
-   "family": "überrascht"
+   "family": "überrascht",
+   "zh": "惊讶的"
   },
   {
    "id": "n487",
@@ -4072,7 +4542,8 @@
    "preps": [
     "über+A"
    ],
-   "family": "überrascht"
+   "family": "überrascht",
+   "zh": "惊喜，惊讶"
   },
   {
    "id": "v488",
@@ -4081,7 +4552,8 @@
    "preps": [
     "aus+D",
     "in+A"
-   ]
+   ],
+   "zh": "翻译"
   },
   {
    "id": "n489",
@@ -4090,7 +4562,8 @@
    "preps": [
     "aus+D",
     "in+A"
-   ]
+   ],
+   "zh": "翻译"
   },
   {
    "id": "a490",
@@ -4099,7 +4572,8 @@
    "preps": [
     "aus+D",
     "in+A"
-   ]
+   ],
+   "zh": "被翻译的"
   },
   {
    "id": "v491",
@@ -4107,7 +4581,8 @@
    "lemma": "sich übertragen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "传播到，转移到"
   },
   {
    "id": "n492",
@@ -4115,7 +4590,8 @@
    "lemma": "die Übertragung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "传播，转让"
   },
   {
    "id": "v493",
@@ -4123,7 +4599,8 @@
    "lemma": "(sich) überzeugen",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "说服；确信"
   },
   {
    "id": "a494",
@@ -4131,7 +4608,8 @@
    "lemma": "überzeugt",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "确信的"
   },
   {
    "id": "v495",
@@ -4139,7 +4617,8 @@
    "lemma": "umgehen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "对待，处理"
   },
   {
    "id": "n496",
@@ -4147,7 +4626,8 @@
    "lemma": "der Umgang",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "相处；处理"
   },
   {
    "id": "v497",
@@ -4155,7 +4635,8 @@
    "lemma": "umschulen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "转行培训"
   },
   {
    "id": "n498",
@@ -4163,7 +4644,8 @@
    "lemma": "die Umschulung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "转行培训"
   },
   {
    "id": "v499",
@@ -4171,7 +4653,8 @@
    "lemma": "sich umsehen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "四处寻找"
   },
   {
    "id": "v500",
@@ -4179,7 +4662,8 @@
    "lemma": "umsteigen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "换乘；改用"
   },
   {
    "id": "n501",
@@ -4187,7 +4671,8 @@
    "lemma": "der Umstieg",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "换乘；转换"
   },
   {
    "id": "v502",
@@ -4195,7 +4680,8 @@
    "lemma": "(sich) umstellen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "调整，转换"
   },
   {
    "id": "n503",
@@ -4203,7 +4689,8 @@
    "lemma": "die Umstellung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "调整，转换"
   },
   {
    "id": "v504",
@@ -4211,7 +4698,8 @@
    "lemma": "unterbrechen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "打断，中断"
   },
   {
    "id": "n505",
@@ -4219,7 +4707,8 @@
    "lemma": "die Unterbrechung",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "中断"
   },
   {
    "id": "v506",
@@ -4228,7 +4717,8 @@
    "preps": [
     "über+A",
     "mit+D"
-   ]
+   ],
+   "zh": "交谈"
   },
   {
    "id": "n507",
@@ -4237,7 +4727,8 @@
    "preps": [
     "über+A",
     "mit+D"
-   ]
+   ],
+   "zh": "交谈；娱乐"
   },
   {
    "id": "v508",
@@ -4247,7 +4738,8 @@
     "von+D",
     "nach+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "与……不同"
   },
   {
    "id": "n509",
@@ -4258,7 +4750,8 @@
     "nach+D",
     "zwischen+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "区分"
   },
   {
    "id": "a510",
@@ -4267,7 +4760,8 @@
    "preps": [
     "nach+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "可区分的"
   },
   {
    "id": "n511",
@@ -4277,7 +4771,8 @@
     "zu+D",
     "zwischen+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "区别"
   },
   {
    "id": "a512",
@@ -4286,7 +4781,8 @@
    "preps": [
     "zu+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "不同的"
   },
   {
    "id": "v513",
@@ -4295,7 +4791,8 @@
    "preps": [
     "zwischen+D"
    ],
-   "family": "unterscheiden"
+   "family": "unterscheiden",
+   "zh": "区分"
   },
   {
    "id": "v514",
@@ -4304,7 +4801,8 @@
    "preps": [
     "bei+D",
     "durch+A"
-   ]
+   ],
+   "zh": "支持"
   },
   {
    "id": "n515",
@@ -4313,7 +4811,8 @@
    "preps": [
     "bei+D",
     "durch+A"
-   ]
+   ],
+   "zh": "支持"
   },
   {
    "id": "n516",
@@ -4321,7 +4820,8 @@
    "lemma": "die Ursache",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "原因"
   },
   {
    "id": "a517",
@@ -4329,7 +4829,8 @@
    "lemma": "ursächlich",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "起因的"
   },
   {
    "id": "v518",
@@ -4338,7 +4839,8 @@
    "preps": [
     "mit+D",
     "zu+D"
-   ]
+   ],
+   "zh": "约定见面"
   },
   {
    "id": "n519",
@@ -4347,7 +4849,8 @@
    "preps": [
     "mit+D",
     "zu+D"
-   ]
+   ],
+   "zh": "约会"
   },
   {
    "id": "a520",
@@ -4356,7 +4859,8 @@
    "preps": [
     "mit+D",
     "zu+D"
-   ]
+   ],
+   "zh": "已约好的"
   },
   {
    "id": "v521",
@@ -4364,7 +4868,8 @@
    "lemma": "sich verabschieden",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "告别"
   },
   {
    "id": "n522",
@@ -4372,7 +4877,8 @@
    "lemma": "die Verabschiedung",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "告别"
   },
   {
    "id": "n523",
@@ -4380,7 +4886,8 @@
    "lemma": "die Verantwortung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "责任"
   },
   {
    "id": "a524",
@@ -4388,7 +4895,8 @@
    "lemma": "verantwortlich",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "负责的"
   },
   {
    "id": "v525",
@@ -4396,7 +4904,8 @@
    "lemma": "verbinden",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "连接，联系"
   },
   {
    "id": "n526",
@@ -4404,7 +4913,8 @@
    "lemma": "die Verbindung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "联系，连接"
   },
   {
    "id": "a527",
@@ -4412,7 +4922,8 @@
    "lemma": "verbunden",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "连接的，相关的"
   },
   {
    "id": "v528",
@@ -4420,7 +4931,8 @@
    "lemma": "verfügen",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "拥有，支配"
   },
   {
    "id": "n529",
@@ -4428,7 +4940,8 @@
    "lemma": "die Verfügbarkeit",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "可用性"
   },
   {
    "id": "v530",
@@ -4436,7 +4949,8 @@
    "lemma": "verführen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "诱使"
   },
   {
    "id": "n531",
@@ -4444,7 +4958,8 @@
    "lemma": "die Verführung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "诱惑"
   },
   {
    "id": "v532",
@@ -4452,7 +4967,8 @@
    "lemma": "vergleichen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "比较"
   },
   {
    "id": "n533",
@@ -4460,7 +4976,8 @@
    "lemma": "der Vergleich",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "比较"
   },
   {
    "id": "a534",
@@ -4468,7 +4985,8 @@
    "lemma": "vergleichbar",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "可比较的"
   },
   {
    "id": "a535",
@@ -4476,7 +4994,8 @@
    "lemma": "verglichen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "相比之下的"
   },
   {
    "id": "v536",
@@ -4484,7 +5003,8 @@
    "lemma": "sich verhalten",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "表现，对待"
   },
   {
    "id": "n537",
@@ -4492,7 +5012,8 @@
    "lemma": "das Verhalten",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "行为，态度"
   },
   {
    "id": "n538",
@@ -4500,7 +5021,8 @@
    "lemma": "das Verhältnis",
    "preps": [
     "zwischen+D"
-   ]
+   ],
+   "zh": "关系，比例"
   },
   {
    "id": "v539",
@@ -4509,7 +5031,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "谈判"
   },
   {
    "id": "n540",
@@ -4518,7 +5041,8 @@
    "preps": [
     "mit+D",
     "über+A"
-   ]
+   ],
+   "zh": "谈判"
   },
   {
    "id": "a541",
@@ -4526,7 +5050,8 @@
    "lemma": "verheiratet",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "已婚的"
   },
   {
    "id": "v542",
@@ -4534,7 +5059,8 @@
    "lemma": "verknüpfen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "联系起来"
   },
   {
    "id": "n543",
@@ -4542,7 +5068,8 @@
    "lemma": "die Verknüpfung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "关联"
   },
   {
    "id": "a544",
@@ -4550,7 +5077,8 @@
    "lemma": "verknüpft",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "关联的"
   },
   {
    "id": "v545",
@@ -4558,7 +5086,8 @@
    "lemma": "verlangen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "渴望，要求"
   },
   {
    "id": "n546",
@@ -4566,7 +5095,8 @@
    "lemma": "das Verlangen",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "渴望，要求"
   },
   {
    "id": "v547",
@@ -4574,7 +5104,8 @@
    "lemma": "sich verlieben",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "爱上"
   },
   {
    "id": "n548",
@@ -4582,7 +5113,8 @@
    "lemma": "die Verliebtheit",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "恋爱状态，迷恋"
   },
   {
    "id": "a549",
@@ -4590,7 +5122,8 @@
    "lemma": "verliebt",
    "preps": [
     "in+A"
-   ]
+   ],
+   "zh": "恋爱的，爱上的"
   },
   {
    "id": "v550",
@@ -4598,7 +5131,8 @@
    "lemma": "sich verpflichten",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "承诺，有义务"
   },
   {
    "id": "n551",
@@ -4606,7 +5140,8 @@
    "lemma": "die Verpflichtung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "义务，承诺"
   },
   {
    "id": "a552",
@@ -4614,7 +5149,8 @@
    "lemma": "verpflichtet",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "有义务的"
   },
   {
    "id": "a553",
@@ -4622,7 +5158,8 @@
    "lemma": "verrückt",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "痴迷的，疯狂的"
   },
   {
    "id": "v554",
@@ -4630,7 +5167,8 @@
    "lemma": "verschieben",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "推迟，推到"
   },
   {
    "id": "n555",
@@ -4638,7 +5176,8 @@
    "lemma": "die Verschiebung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "推迟，转移"
   },
   {
    "id": "a556",
@@ -4646,7 +5185,8 @@
    "lemma": "verschieden",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "不同的"
   },
   {
    "id": "v557",
@@ -4654,7 +5194,8 @@
    "lemma": "sich versichern",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "投保"
   },
   {
    "id": "n558",
@@ -4662,7 +5203,8 @@
    "lemma": "die Versicherung",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "保险"
   },
   {
    "id": "a559",
@@ -4670,7 +5212,8 @@
    "lemma": "versichert",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "已投保的"
   },
   {
    "id": "v560",
@@ -4678,7 +5221,8 @@
    "lemma": "sich versöhnen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "和解"
   },
   {
    "id": "n561",
@@ -4686,7 +5230,8 @@
    "lemma": "die Versöhnung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "和解"
   },
   {
    "id": "a562",
@@ -4694,7 +5239,8 @@
    "lemma": "versöhnt",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "已和解的"
   },
   {
    "id": "v563",
@@ -4702,7 +5248,8 @@
    "lemma": "versorgen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "供应，照顾"
   },
   {
    "id": "n564",
@@ -4710,7 +5257,8 @@
    "lemma": "die Versorgung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "供应，照料"
   },
   {
    "id": "a565",
@@ -4718,7 +5266,8 @@
    "lemma": "versorgt",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "得到供应的，被照顾的"
   },
   {
    "id": "n566",
@@ -4727,7 +5276,8 @@
    "preps": [
     "für+A"
    ],
-   "family": "verstehen"
+   "family": "verstehen",
+   "zh": "理解"
   },
   {
    "id": "v567",
@@ -4736,7 +5286,8 @@
    "preps": [
     "von+D"
    ],
-   "family": "verstehen"
+   "family": "verstehen",
+   "zh": "懂得，了解"
   },
   {
    "id": "v568",
@@ -4744,7 +5295,8 @@
    "lemma": "vertragen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "耐受；相处"
   },
   {
    "id": "n569",
@@ -4752,7 +5304,8 @@
    "lemma": "die Verträglichkeit",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "耐受性，相容性"
   },
   {
    "id": "a570",
@@ -4760,7 +5313,8 @@
    "lemma": "verträglich",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "耐受的，相容的"
   },
   {
    "id": "v571",
@@ -4768,7 +5322,8 @@
    "lemma": "sich vorstellen",
    "preps": [
     "unter+D"
-   ]
+   ],
+   "zh": "想象（unter：理解为）"
   },
   {
    "id": "v572",
@@ -4776,7 +5331,8 @@
    "lemma": "verstoßen",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "违反"
   },
   {
    "id": "n573",
@@ -4784,7 +5340,8 @@
    "lemma": "der Verstoß",
    "preps": [
     "gegen+A"
-   ]
+   ],
+   "zh": "违反"
   },
   {
    "id": "v574",
@@ -4794,7 +5351,8 @@
     "auf+A",
     "in+A"
    ],
-   "family": "vertrauen"
+   "family": "vertrauen",
+   "zh": "信任"
   },
   {
    "id": "n575",
@@ -4804,7 +5362,8 @@
     "auf+A",
     "in+A"
    ],
-   "family": "vertrauen"
+   "family": "vertrauen",
+   "zh": "信任"
   },
   {
    "id": "a576",
@@ -4813,7 +5372,8 @@
    "preps": [
     "mit+D"
    ],
-   "family": "vertrauen"
+   "family": "vertrauen",
+   "zh": "熟悉的"
   },
   {
    "id": "n577",
@@ -4821,7 +5381,8 @@
    "lemma": "die Verwandtschaft",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "亲属关系"
   },
   {
    "id": "a578",
@@ -4829,7 +5390,8 @@
    "lemma": "verwandt",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "有亲属关系的，相关的"
   },
   {
    "id": "v579",
@@ -4837,7 +5399,8 @@
    "lemma": "verwechseln",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "混淆"
   },
   {
    "id": "n580",
@@ -4845,7 +5408,8 @@
    "lemma": "die Verwechslung",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "混淆"
   },
   {
    "id": "a581",
@@ -4853,7 +5417,8 @@
    "lemma": "verwechselt",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "被混淆的"
   },
   {
    "id": "v582",
@@ -4861,7 +5426,8 @@
    "lemma": "verweisen",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "指向，提示参阅"
   },
   {
    "id": "n583",
@@ -4869,7 +5435,8 @@
    "lemma": "der Verweis",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "参阅，指引"
   },
   {
    "id": "v584",
@@ -4880,7 +5447,8 @@
     "zu+D",
     "bei+D",
     "in+D"
-   ]
+   ],
+   "zh": "使用"
   },
   {
    "id": "n585",
@@ -4891,7 +5459,8 @@
     "zu+D",
     "bei+D",
     "in+D"
-   ]
+   ],
+   "zh": "使用"
   },
   {
    "id": "v586",
@@ -4899,7 +5468,8 @@
    "lemma": "verzichten",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "放弃"
   },
   {
    "id": "n587",
@@ -4907,7 +5477,8 @@
    "lemma": "der Verzicht",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "放弃"
   },
   {
    "id": "v588",
@@ -4915,7 +5486,8 @@
    "lemma": "verzweifeln",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "绝望"
   },
   {
    "id": "a589",
@@ -4923,7 +5495,8 @@
    "lemma": "verzweifelt",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "绝望的"
   },
   {
    "id": "a590",
@@ -4931,7 +5504,8 @@
    "lemma": "voll",
    "preps": [
     "von+D"
-   ]
+   ],
+   "zh": "充满……的"
   },
   {
    "id": "v591",
@@ -4939,7 +5513,8 @@
    "lemma": "sich vorbereiten",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "准备"
   },
   {
    "id": "n592",
@@ -4947,7 +5522,8 @@
    "lemma": "die Vorbereitung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "准备"
   },
   {
    "id": "a593",
@@ -4955,7 +5531,8 @@
    "lemma": "vorbereitet",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "有准备的"
   },
   {
    "id": "v594",
@@ -4963,7 +5540,8 @@
    "lemma": "vorkommen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "出现，发生"
   },
   {
    "id": "n595",
@@ -4971,7 +5549,8 @@
    "lemma": "das Vorkommen",
    "preps": [
     "bei+D"
-   ]
+   ],
+   "zh": "出现，存在"
   },
   {
    "id": "v596",
@@ -4979,7 +5558,8 @@
    "lemma": "warnen",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "警告"
   },
   {
    "id": "n597",
@@ -4987,7 +5567,8 @@
    "lemma": "die Warnung",
    "preps": [
     "vor+D"
-   ]
+   ],
+   "zh": "警告"
   },
   {
    "id": "v598",
@@ -4995,7 +5576,8 @@
    "lemma": "warten",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "等待"
   },
   {
    "id": "n599",
@@ -5003,7 +5585,8 @@
    "lemma": "das Warten",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "等待"
   },
   {
    "id": "v600",
@@ -5011,7 +5594,8 @@
    "lemma": "weitergeben",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "转交，传递"
   },
   {
    "id": "n601",
@@ -5019,7 +5603,8 @@
    "lemma": "die Weitergabe",
    "preps": [
     "an+A"
-   ]
+   ],
+   "zh": "转交，传递"
   },
   {
    "id": "v602",
@@ -5027,7 +5612,8 @@
    "lemma": "werben",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "做广告，宣传"
   },
   {
    "id": "n603",
@@ -5035,7 +5621,8 @@
    "lemma": "die Werbung",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "广告"
   },
   {
    "id": "v604",
@@ -5044,7 +5631,8 @@
    "preps": [
     "um+A",
     "mit+D"
-   ]
+   ],
+   "zh": "打赌"
   },
   {
    "id": "n605",
@@ -5053,7 +5641,8 @@
    "preps": [
     "um+A",
     "mit+D"
-   ]
+   ],
+   "zh": "赌注"
   },
   {
    "id": "n606",
@@ -5061,7 +5650,8 @@
    "lemma": "die Wichtigkeit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "重要性"
   },
   {
    "id": "a607",
@@ -5069,7 +5659,8 @@
    "lemma": "wichtig",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "重要的"
   },
   {
    "id": "n608",
@@ -5077,7 +5668,8 @@
    "lemma": "der Widerspruch",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "矛盾，反驳"
   },
   {
    "id": "v609",
@@ -5085,7 +5677,8 @@
    "lemma": "wirken",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "起作用；给人……印象"
   },
   {
    "id": "n610",
@@ -5093,7 +5686,8 @@
    "lemma": "die Wirkung",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "作用，效果"
   },
   {
    "id": "v611",
@@ -5102,7 +5696,8 @@
    "preps": [
     "mit+D",
     "bei+D"
-   ]
+   ],
+   "zh": "感到舒服"
   },
   {
    "id": "n612",
@@ -5110,7 +5705,8 @@
    "lemma": "der Wunsch",
    "preps": [
     "nach+D"
-   ]
+   ],
+   "zh": "愿望"
   },
   {
    "id": "n613",
@@ -5118,7 +5714,8 @@
    "lemma": "die Wut",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "愤怒"
   },
   {
    "id": "a614",
@@ -5126,7 +5723,8 @@
    "lemma": "wütend",
    "preps": [
     "auf+A"
-   ]
+   ],
+   "zh": "愤怒的"
   },
   {
    "id": "v615",
@@ -5134,7 +5732,8 @@
    "lemma": "sich wundern",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "感到惊讶"
   },
   {
    "id": "n616",
@@ -5142,7 +5741,8 @@
    "lemma": "die Verwunderung",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊讶"
   },
   {
    "id": "a617",
@@ -5150,7 +5750,8 @@
    "lemma": "verwundert",
    "preps": [
     "über+A"
-   ]
+   ],
+   "zh": "惊讶的"
   },
   {
    "id": "n618",
@@ -5158,7 +5759,8 @@
    "lemma": "die Zufriedenheit",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "满意"
   },
   {
    "id": "a619",
@@ -5166,7 +5768,8 @@
    "lemma": "zufrieden",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "满意的"
   },
   {
    "id": "n620",
@@ -5174,7 +5777,8 @@
    "lemma": "die Zugehörigkeit",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "归属"
   },
   {
    "id": "a621",
@@ -5182,7 +5786,8 @@
    "lemma": "zugehörig",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "属于……的"
   },
   {
    "id": "n622",
@@ -5191,7 +5796,8 @@
    "preps": [
     "für+A",
     "zu+D"
-   ]
+   ],
+   "zh": "好感，喜爱"
   },
   {
    "id": "n623",
@@ -5199,7 +5805,8 @@
    "lemma": "die Zurückhaltung",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "保留，克制"
   },
   {
    "id": "a624",
@@ -5207,7 +5814,8 @@
    "lemma": "zurückhaltend",
    "preps": [
     "gegenüber+D"
-   ]
+   ],
+   "zh": "保守的，矜持的"
   },
   {
    "id": "v625",
@@ -5215,7 +5823,8 @@
    "lemma": "zusammenarbeiten",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "合作"
   },
   {
    "id": "n626",
@@ -5223,7 +5832,8 @@
    "lemma": "die Zusammenarbeit",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "合作"
   },
   {
    "id": "v627",
@@ -5231,7 +5841,8 @@
    "lemma": "zusammenhängen",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "有关联"
   },
   {
    "id": "n628",
@@ -5239,7 +5850,8 @@
    "lemma": "der Zusammenhang",
    "preps": [
     "mit+D"
-   ]
+   ],
+   "zh": "关联"
   },
   {
    "id": "v629",
@@ -5247,7 +5859,8 @@
    "lemma": "zustimmen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "同意"
   },
   {
    "id": "n630",
@@ -5255,7 +5868,8 @@
    "lemma": "die Zustimmung",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "同意"
   },
   {
    "id": "n631",
@@ -5263,7 +5877,8 @@
    "lemma": "die Zuständigkeit",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "职责，管辖"
   },
   {
    "id": "a632",
@@ -5271,7 +5886,8 @@
    "lemma": "zuständig",
    "preps": [
     "für+A"
-   ]
+   ],
+   "zh": "负责的，主管的"
   },
   {
    "id": "v633",
@@ -5279,7 +5895,8 @@
    "lemma": "zweifeln",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "怀疑"
   },
   {
    "id": "n634",
@@ -5287,7 +5904,8 @@
    "lemma": "der Zweifel",
    "preps": [
     "an+D"
-   ]
+   ],
+   "zh": "怀疑"
   },
   {
    "id": "v635",
@@ -5295,7 +5913,8 @@
    "lemma": "zwingen",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "强迫"
   },
   {
    "id": "n636",
@@ -5303,7 +5922,8 @@
    "lemma": "der Zwang",
    "preps": [
     "zu+D"
-   ]
+   ],
+   "zh": "强迫，压力"
   }
  ]
 }

@@ -1,4 +1,4 @@
-import raw from './klett-c1.json';
+import raw from './words.json';
 import type { DataFile, Entry } from '../types';
 
 const data = raw as unknown as DataFile;

@@ -1,9 +1,6 @@
-# Source: Klett, Kontext C1, "Verbs, nouns, adjectives with prepositions" (13 pages).
-# Format per line: Verb | Noun | Adjective | Preposition+case (separated by /) | Family | zh | Note
+# Format per line: Verb | Noun | Adjective | Preposition+case (separated by /) | Family | Note
 #  - multiple words in a cell are separated by " / "
-#  - zh starts with * => applies to all words in the row, otherwise only to the first word
 #  - Family is a freely chosen key for the word-family tasks
-#  - zh notes on pages 9/10 come from handwritten annotations in the PDF
 # Duplicates in the source (Abneigung, Anspruch, ausgehen, messen an + D) are listed only once.
 
 # --- Page 1
@@ -239,17 +236,17 @@ reizen|der Reiz||an+D
 |der Respekt||vor+D
 (sich) retten|die Rettung||vor+D
 
-# --- Page 9 (zh = handwritten annotations)
-sich richten||gerichtet|an+A||*面向，瞄准
+# --- Page 9
+sich richten||gerichtet|an+A||
 sagen|||zu+D/über+A
-|der Schaden|schädlich|für+A||*损伤，损失，有害
-sich schämen|die Scham||für+A||羞耻，惭愧
-scheitern|||an+D||失败；落空，搁浅，遇难
-schließen|||auf+A||根据……得出结论
-schmecken|der Geschmack||nach+D||尝起来像
-schreiben|das Schreiben||an+A||给……写信／邮件／SNS
-|die Schuld|schuld|an+D||*责任归咎于
-sensibilisieren|die Sensibilität|sensibel|für+A||*对……敏感
+|der Schaden|schädlich|für+A||
+sich schämen|die Scham||für+A||
+scheitern|||an+D||
+schließen|||auf+A||
+schmecken|der Geschmack||nach+D||
+schreiben|das Schreiben||an+A||
+|die Schuld|schuld|an+D||
+sensibilisieren|die Sensibilität|sensibel|für+A||
 |die Sicherheit|sicher|vor+D
 siegen|der Sieg||über+A
 |die Skepsis|skeptisch|gegenüber+D
@@ -270,7 +267,7 @@ teilnehmen|die Teilnahme||an+D
 telefonieren|das Telefonat||mit+D
 
 # --- Page 10
-tendieren|die Tendenz||zu+D||趋向
+tendieren|die Tendenz||zu+D||
 trauern|die Trauer||um+A|trauer
 |die Trauer|traurig|über+A|trauer
 träumen|der Traum||von+D

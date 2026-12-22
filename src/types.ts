@@ -1,6 +1,6 @@
 export type Pos = 'verb' | 'noun' | 'adj';
 
-/** A word from the Klett table with all listed preposition + case combinations. */
+/** A word with all listed preposition + case combinations. */
 export interface Entry {
   id: string;
   pos: Pos;
@@ -15,7 +15,7 @@ export interface Entry {
 }
 
 export interface DataFile {
-  meta: { source: string; rows: number; entryCount: number };
+  meta: { rows: number; entryCount: number };
   entries: Entry[];
 }
 

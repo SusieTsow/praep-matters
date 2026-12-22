@@ -1,21 +1,32 @@
-@use 'tokens' as *;
+@use "tokens" as *;
 
 // ---------- Header / HUD ----------
 .topbar {
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   gap: var(--space-3);
+
+  .btn {
+    white-space: nowrap;
+    padding: var(--space-1) var(--space-3);
+  }
 
   &__title {
     font-size: 1.05rem;
     font-weight: 800;
+    white-space: nowrap;
   }
 
   &__extra {
     margin-left: auto;
     display: flex;
     align-items: center;
-    gap: var(--space-3);
+    gap: var(--space-2);
+  }
+
+  .hud__item {
+    white-space: nowrap;
   }
 }
 
@@ -147,25 +158,20 @@
 }
 
 .option {
+  @include chunky;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: var(--space-1);
   padding: var(--space-4) var(--space-2);
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: var(--weight-strong);
+  color: var(--color-text);
   background: var(--color-surface);
-  border: 2px solid var(--color-line);
   border-radius: var(--radius-m);
-  box-shadow: var(--shadow-card);
-  transition: transform 0.08s ease, border-color 0.12s ease;
 
   &:hover:not(:disabled) {
-    border-color: var(--color-accent);
-  }
-
-  &:active:not(:disabled) {
-    transform: translateY(2px);
+    background: var(--color-accent-soft);
   }
 
   &:disabled {
@@ -181,7 +187,7 @@
   display: grid;
   place-items: center;
   padding: var(--space-4);
-  background: rgb(245 244 239 / 0.86);
+  background: var(--overlay-bg);
   backdrop-filter: blur(3px);
 
   &__card {
@@ -226,14 +232,15 @@
 
 // ---------- Round-based modes ----------
 .timer {
-  height: 6px;
+  height: 16px;
   background: var(--color-surface-2);
-  border-radius: 999px;
+  border-radius: var(--radius-s);
   overflow: hidden;
 
   &__fill {
     height: 100%;
     background: var(--color-accent);
+    border-radius: var(--radius-s);
     transform-origin: left center;
     animation: timer-shrink linear forwards;
 
@@ -316,7 +323,10 @@
   border: 2px solid var(--color-line);
   border-radius: var(--radius-m);
   box-shadow: var(--shadow-card);
-  transition: transform 0.08s ease, border-color 0.12s ease, background 0.12s ease;
+  transition:
+    transform 0.08s ease,
+    border-color 0.12s ease,
+    background 0.12s ease;
 
   &:hover:not(:disabled) {
     border-color: var(--color-accent);
@@ -335,8 +345,8 @@
   }
 
   &.is-selected {
-    border-color: var(--color-accent);
-    background: var(--color-surface-2);
+    border-color: var(--color-ink);
+    background: var(--color-accent-soft);
   }
 
   &.is-ok,
@@ -431,19 +441,22 @@
 
 .chip {
   padding: var(--space-2) var(--space-3);
-  font-weight: 700;
+  font-weight: var(--weight-strong);
+  color: var(--color-text);
   background: var(--color-surface);
   border: 2px solid var(--color-line);
   border-radius: 999px;
-  transition: border-color 0.12s ease, background 0.12s ease;
+  transition:
+    border-color 0.12s ease,
+    background 0.12s ease;
 
   &:hover:not(:disabled) {
     border-color: var(--color-accent);
   }
 
   &.is-selected {
-    border-color: var(--color-accent);
-    background: var(--color-surface-2);
+    border-color: var(--color-ink);
+    background: var(--color-accent-soft);
   }
 
   &.is-ok {
